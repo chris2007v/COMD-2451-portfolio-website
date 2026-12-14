@@ -6,20 +6,12 @@
     <title>Christian Vazquez | Contact</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=30">
+    <link rel="stylesheet" href="css/my-styles.css?v=31">
     <style>
         .contact-wrap {
             max-width: 720px;
             margin: 24px auto;
             padding: 26px 30px;
-            border-radius: 12px;
-            background: linear-gradient(145deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.20));
-            backdrop-filter: blur(20px) saturate(165%);
-            -webkit-backdrop-filter: blur(20px) saturate(165%);
-            border: 1.5px solid rgba(255, 255, 255, 0.8);
-            box-shadow:
-                inset 0 1px 2px rgba(255, 255, 255, 0.88),
-                0 12px 30px rgba(20, 17, 19, 0.10);
         }
         .contact-field {
             margin-bottom: 16px;
@@ -27,7 +19,7 @@
         .contact-field label {
             display: block;
             margin-bottom: 6px;
-            color: #141113;
+            color: #ffffff;
         }
         .contact-field input,
         .contact-field textarea {
@@ -35,10 +27,14 @@
             box-sizing: border-box;
             padding: 10px 14px;
             border-radius: 10px;
-            border: 1.5px solid rgba(255, 255, 255, 0.85);
-            background: rgba(255, 255, 255, 0.72);
-            color: #141113;
+            border: 1.5px solid rgba(255, 255, 255, 0.55);
+            background: rgba(255, 255, 255, 0.16);
+            color: #ffffff;
             font-family: inherit;
+        }
+        .contact-field input::placeholder,
+        .contact-field textarea::placeholder {
+            color: rgba(255, 255, 255, 0.72);
         }
         .contact-field textarea {
             min-height: 130px;
@@ -49,9 +45,9 @@
             margin-top: 16px;
             padding: 12px 16px;
             border-radius: 10px;
-            background: rgba(255, 255, 255, 0.78);
-            border: 1.5px solid rgba(255, 0, 108, 0.45);
-            color: #141113;
+            background: rgba(255, 0, 108, 0.35);
+            border: 1.5px solid rgba(255, 255, 255, 0.55);
+            color: #ffffff;
         }
         .contact-status.is-visible {
             display: block;
