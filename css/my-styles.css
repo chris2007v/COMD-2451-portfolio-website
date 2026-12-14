@@ -59,43 +59,50 @@ body.site-body {
     margin-right: 0;
 }
 
-.site-nav a,
-.site-main a.hero-cta,
-.hero-cta,
-.gallery-filter-btn {
+body.site-body .site-nav a,
+body.site-body .site-main a.hero-cta,
+body.site-body .hero-cta,
+body.site-body .gallery-filter-btn {
     display: inline-block;
     padding: 8px 16px;
     background: linear-gradient(
-        135deg,
-        rgba(255, 135, 185, 0.34),
-        rgba(255, 0, 108, 0.36)
+        145deg,
+        rgba(255, 185, 215, 0.24) 0%,
+        rgba(255, 65, 145, 0.20) 55%,
+        rgba(255, 0, 108, 0.14) 100%
     );
-    backdrop-filter: blur(22px) saturate(180%);
-    -webkit-backdrop-filter: blur(22px) saturate(180%);
-    border: 1.5px solid rgba(255, 175, 210, 0.55);
+    backdrop-filter: blur(28px) saturate(190%);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    border: 1.5px solid rgba(255, 190, 220, 0.48);
     border-radius: 10px;
     box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.35),
-        0 0 20px rgba(255, 0, 108, 0.24),
-        0 8px 20px rgba(255, 0, 108, 0.28);
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.38),
+        inset 0 -1px 2px rgba(255, 0, 108, 0.18),
+        0 0 20px rgba(255, 0, 108, 0.18),
+        0 8px 20px rgba(14, 3, 8, 0.32);
     color: #ffffff;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
     text-decoration: none;
     cursor: pointer;
     transition: background 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.site-nav a:hover,
-.site-nav a[aria-current="page"],
-.site-main a.hero-cta:hover,
-.hero-cta:hover,
-.gallery-filter-btn:hover,
-.gallery-filter-btn.is-active {
-    background: rgba(255, 255, 255, 0.92);
-    background-color: #ffffff;
+body.site-body .site-nav a:hover,
+body.site-body .site-nav a[aria-current="page"],
+body.site-body .site-main a.hero-cta:hover,
+body.site-body .hero-cta:hover,
+body.site-body .gallery-filter-btn:hover,
+body.site-body .gallery-filter-btn.is-active {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.92),
+        rgba(255, 220, 236, 0.84)
+    );
     color: #ff006c;
+    text-shadow: none;
     border-color: rgba(255, 255, 255, 0.95);
     box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.7),
+        inset 0 1px 1px rgba(255, 255, 255, 0.75),
         0 0 24px rgba(255, 0, 108, 0.32),
         0 8px 22px rgba(255, 0, 108, 0.24);
     text-decoration: none;
