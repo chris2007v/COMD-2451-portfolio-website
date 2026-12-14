@@ -6,7 +6,7 @@
     <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=44">
+    <link rel="stylesheet" href="css/my-styles.css?v=59">
     <style>
         .contact-wrap {
             max-width: 720px;
@@ -97,7 +97,7 @@
                     <label for="sender-message">Message</label>
                     <textarea id="sender-message" name="message" required placeholder="Share details about your project..."></textarea>
                 </div>
-                <button type="submit" class="w3-button hero-cta">Send Note</button>
+                <button type="submit" class="w3-button hero-cta">Send Email</button>
             </form>
 
             <div id="contact-form-status" class="contact-status" role="status" aria-live="polite"></div>
@@ -115,8 +115,8 @@
             if (form && status) {
                 form.addEventListener("submit", function (event) {
                     event.preventDefault();
-                    const nameVal = document.getElementById("sender-name").value.trim();
-                    status.textContent = "Thanks" + (nameVal ? ", " + nameVal : "") + " — your message details are ready.";
+                    const nameVal = document.getElementById("sender-name").value.trim() || "there";
+                    status.textContent = "Thanks, " + nameVal + " — your inquiry has been received";
                     status.classList.add("is-visible");
                     form.reset();
                 });
