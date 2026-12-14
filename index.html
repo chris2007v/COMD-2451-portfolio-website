@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=21">
+    <link rel="stylesheet" href="css/my-styles.css?v=22">
     <style>
         .contact-confirmation-box {
             display: none;
@@ -278,4 +278,168 @@
             <div class="w3-row-padding">
                 <div class="w3-col s12 m6">
                     <h3>Creative Direction</h3>
-                    <p>
+                    <p>Focused on visual identity, apparel graphics, and campaign visuals for streetwear, fashion, and music.</p>
+                </div>
+                <div class="w3-col s12 m6">
+                    <h3>Process and Tools</h3>
+                    <p>Built across Photoshop, Illustrator, InDesign, Blender, and home screen printing.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w3-container w3-center w3-padding-24 site-footer">
+        <p>&copy; 2026 Christian Vazquez</p>
+    </footer>
+
+    <div id="inline-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+        <div id="inline-lightbox-box">
+            <button type="button" id="inline-lightbox-close" aria-label="Close preview">&times; Close</button>
+            <img id="inline-lightbox-img" src="" alt="">
+            <h3 id="inline-lightbox-title"></h3>
+            <p id="inline-lightbox-desc"></p>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const emailAddr = "cdravenv@gmail.com";
+            const quickEmailBtn = document.getElementById("quick-contact-btn");
+            const copyEmailBtn = document.getElementById("copy-address-btn");
+            const statusBox = document.getElementById("email-status");
+            const statusMsg = document.getElementById("email-status-msg");
+
+            if (quickEmailBtn) {
+                quickEmailBtn.addEventListener("click", function () {
+                    statusMsg.textContent = "Confirmation: Opening an email draft to " + emailAddr + ". ";
+                    statusBox.classList.add("is-visible");
+                });
+            }
+
+            if (copyEmailBtn) {
+                copyEmailBtn.addEventListener("click", function () {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(emailAddr).then(function () {
+                            statusMsg.textContent = "Confirmation: Copied " + emailAddr + " to your clipboard. ";
+                            statusBox.classList.add("is-visible");
+                        });
+                    } else {
+                        statusMsg.textContent = "Confirmation: Direct email is " + emailAddr + ". ";
+                        statusBox.classList.add("is-visible");
+                    }
+                });
+            }
+
+            const filterButtons = document.querySelectorAll(".gallery-filter-btn");
+            const dropdownLinks = document.querySelectorAll(".dropdown-content a[data-filter]");
+            const galleryCols = document.querySelectorAll("#gallery-strip > .w3-col");
+
+            function applyGalleryFilter(category, shouldScroll) {
+                const target = category || "all";
+                galleryCols.forEach(function (col) {
+                    const colCat = col.getAttribute("data-category");
+                    const show = target === "all" || colCat === target;
+                    col.style.display = show ? "flex" : "none";
+                });
+
+                filterButtons.forEach(function (btn) {
+                    const active = btn.getAttribute("data-filter") === target;
+                    btn.classList.toggle("is-active", active);
+                });
+
+                if (shouldScroll) {
+                    const heading = document.getElementById("selected-work");
+                    if (heading) {
+                        heading.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
+                }
+            }
+
+            filterButtons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    applyGalleryFilter(btn.getAttribute("data-filter"), false);
+                });
+            });
+
+            dropdownLinks.forEach(function (link) {
+                link.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    applyGalleryFilter(link.getAttribute("data-filter"), true);
+                });
+            });
+
+            const lightbox = document.getElementById("inline-lightbox");
+            const closeBtn = document.getElementById("inline-lightbox-close");
+            const lbImg = document.getElementById("inline-lightbox-img");
+            const lbTitle = document.getElementById("inline-lightbox-title");
+            const lbDesc = document.getElementById("inline-lightbox-desc");
+            let triggerBeforeOpen = null;
+
+            function openModal(trigger) {
+                if (!lightbox || !lbImg) return;
+                const card = trigger.closest(".gallery-card");
+                const img = trigger.querySelector("img") || (card ? card.querySelector("img") : null);
+                const h3 = card ? card.querySelector("h3") : null;
+                const p = card ? card.querySelector("p") : null;
+                const fullSrc = trigger.getAttribute("data-full-src") || trigger.getAttribute("href");
+                const thumbSrc = img ? img.getAttribute("src") : "";
+
+                triggerBeforeOpen = trigger;
+                lbImg.onerror = function () {
+                    if (thumbSrc && lbImg.getAttribute("src") !== thumbSrc) {
+                        lbImg.src = thumbSrc;
+                    }
+                };
+                lbImg.src = fullSrc || thumbSrc;
+                lbImg.alt = img ? img.alt : "";
+                if (lbTitle) lbTitle.textContent = h3 ? h3.textContent : "";
+                if (lbDesc) lbDesc.textContent = p ? p.textContent : "";
+
+                lightbox.style.display = "flex";
+                lightbox.classList.add("is-open");
+                lightbox.setAttribute("aria-hidden", "false");
+                if (closeBtn) closeBtn.focus();
+            }
+
+            function closeModal() {
+                if (!lightbox) return;
+                lightbox.style.display = "none";
+                lightbox.classList.remove("is-open");
+                lightbox.setAttribute("aria-hidden", "true");
+                if (lbImg) lbImg.src = "";
+                if (triggerBeforeOpen) {
+                    triggerBeforeOpen.focus();
+                    triggerBeforeOpen = null;
+                }
+            }
+
+            document.addEventListener("click", function (event) {
+                const trigger = event.target.closest(".gallery-trigger, .gallery-card a");
+                if (!trigger) return;
+                event.preventDefault();
+                openModal(trigger);
+            });
+
+            if (closeBtn) {
+                closeBtn.addEventListener("click", closeModal);
+            }
+
+            if (lightbox) {
+                lightbox.addEventListener("click", function (event) {
+                    if (event.target === lightbox) {
+                        closeModal();
+                    }
+                });
+            }
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+                    closeModal();
+                }
+            });
+        })();
+    </script>
+    <script src="js/frost-effect.js"></script>
+
+</body>
+</html>
