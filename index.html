@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=54">
+    <link rel="stylesheet" href="css/my-styles.css?v=60">
     <style>
         .gallery-trigger {
             display: block;
@@ -27,7 +27,29 @@
         <h1>Christian Vazquez</h1>
         <nav class="site-nav" aria-label="Primary navigation">
             <ul>
-                <li><a href="index.html" aria-current="page">Gallery</a></li>
+                <li class="nav-dropdown">
+                    <a href="index.html" aria-current="page" aria-haspopup="true" aria-expanded="false">Gallery</a>
+                    <div class="nav-dropdown-menu" aria-label="Gallery categories">
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Apparel</span>
+                            <a href="#cd07">cd07</a>
+                            <a href="#love">love</a>
+                            <a href="#deadlypeace">deadlypeace</a>
+                        </div>
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Typography</span>
+                            <a href="#red">red</a>
+                            <a href="#murakami">murakami</a>
+                            <a href="#spookfest">spookfest</a>
+                        </div>
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Photography</span>
+                            <a href="#neonlight">neonlight</a>
+                            <a href="#studioportrait">studioportrait</a>
+                            <a href="#hoodedportrait">hoodedportrait</a>
+                        </div>
+                    </div>
+                </li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -48,7 +70,7 @@
         </div>
 
         <section class="w3-row-padding">
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="cd07" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/cd07.jpg" aria-label="View CD07 larger">
                         <img src="assets/cd07-300dpi.jpg" alt="CD07 graphic" class="gallery-img">
@@ -60,7 +82,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="deadlypeace" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/deadly-peace.jpg" aria-label="View Deadly Peace larger">
                         <img src="assets/deadly-peace-300dpi.jpg" alt="Deadly Peace graphic" class="gallery-img">
@@ -72,7 +94,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="love" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/love.jpg" aria-label="View Love larger">
                         <img src="assets/love-300dpi.jpg" alt="Love graphic" class="gallery-img">
@@ -84,7 +106,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="hoodedportrait" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/hooded-portrait.jpg" aria-label="View Hooded Portrait larger">
                         <img src="assets/hooded-portrait-300dpi.jpg" alt="Hooded portrait" class="gallery-img">
@@ -96,7 +118,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="neonlight" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/neon-light-portrait.jpg" aria-label="View Neon Light Portrait larger">
                         <img src="assets/neon-light-portrait-300dpi.jpg" alt="Neon light portrait" class="gallery-img">
@@ -108,7 +130,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="studioportrait" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/studio-portrait.jpg" aria-label="View Studio Portrait larger">
                         <img src="assets/studio-portrait-300dpi.jpg" alt="Studio portrait" class="gallery-img">
@@ -120,7 +142,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="murakami" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/takashi-murakami-poster.jpg" aria-label="View Takashi Murakami Poster larger">
                         <img src="assets/takashi-murakami-poster-300dpi.jpg" alt="Takashi Murakami poster" class="gallery-img">
@@ -132,7 +154,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="spookfest" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/spookfest-poster.jpg" aria-label="View Spookfest Poster larger">
                         <img src="assets/spookfest-poster-300dpi.jpg" alt="Spookfest poster" class="gallery-img">
@@ -144,7 +166,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom">
+            <article id="red" class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/red-across-the-globe.jpg" aria-label="View RED Across the Globe larger">
                         <img src="assets/red-across-the-globe-300dpi.jpg" alt="RED Across the Globe poster" class="gallery-img">
@@ -230,6 +252,23 @@
             }
 
             document.addEventListener("click", function (event) {
+                const dropdownLink = event.target.closest(".nav-dropdown-menu a");
+                if (dropdownLink) {
+                    const hash = dropdownLink.getAttribute("href");
+                    if (hash && hash.startsWith("#")) {
+                        const targetArticle = document.querySelector(hash);
+                        const trigger = targetArticle ? targetArticle.querySelector(".gallery-trigger") : null;
+                        if (targetArticle && trigger) {
+                            event.preventDefault();
+                            targetArticle.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+                            setTimeout(function () {
+                                openModal(trigger);
+                            }, 250);
+                        }
+                    }
+                    return;
+                }
+
                 const trigger = event.target.closest(".gallery-trigger, .gallery-card a");
                 if (!trigger) return;
                 event.preventDefault();
