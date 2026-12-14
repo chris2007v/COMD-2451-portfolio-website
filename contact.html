@@ -90,7 +90,8 @@
 
     <main class="w3-content site-main">
         <section class="contact-wrap" aria-label="Contact form">
-            <form id="portfolio-contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <form id="portfolio-contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="38f987da-7f36-49ba-9a6c-1832fafa21ac">
                 <div class="contact-field">
                     <label for="sender-name">Name</label>
                     <input type="text" id="sender-name" name="name" required placeholder="Your name">
@@ -142,13 +143,14 @@
                         body: new FormData(form),
                         headers: { "Accept": "application/json" }
                     });
+                    const data = await response.json();
 
-                    if (response.ok) {
+                    if (response.ok && data.success) {
                         status.textContent = "Thanks for reaching out! Your message has been sent.";
                         status.classList.add("is-visible");
                         form.reset();
                     } else {
-                        throw new Error("Submission failed");
+                        throw new Error(data.message || "Submission failed");
                     }
                 } catch (err) {
                     status.textContent = "Something went wrong. Please try again or reach out via Instagram.";
