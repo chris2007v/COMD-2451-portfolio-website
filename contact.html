@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Christian Vazquez | Contact</title>
+    <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=40">
+    <link rel="stylesheet" href="css/my-styles.css?v=42">
     <style>
         .contact-wrap {
             max-width: 720px;
@@ -26,11 +26,10 @@
             width: 100%;
             box-sizing: border-box;
             padding: 11px 14px;
-            border-radius: 10px;
+            border-radius: 8px;
             border: 1.5px solid rgba(255, 0, 108, 0.35);
             background: rgba(255, 0, 108, 0.12);
             color: #ffffff;
-            text-shadow: 0 1px 5px rgba(255, 0, 108, 0.45);
             font-family: inherit;
         }
         .contact-field input:focus,
@@ -38,11 +37,11 @@
             outline: none;
             border-color: #ff006c;
             background: rgba(255, 0, 108, 0.18);
-            box-shadow: 0 0 16px rgba(255, 0, 108, 0.24);
+            box-shadow: 0 0 14px rgba(255, 0, 108, 0.22);
         }
         .contact-field input::placeholder,
         .contact-field textarea::placeholder {
-            color: rgba(255, 255, 255, 0.88);
+            color: rgba(255, 255, 255, 0.85);
         }
         .contact-field textarea {
             min-height: 130px;
@@ -52,9 +51,9 @@
             display: none;
             margin-top: 16px;
             padding: 12px 16px;
-            border-radius: 10px;
-            background: rgba(255, 0, 108, 0.14);
+            border-radius: 8px;
             border: 1.5px solid rgba(255, 0, 108, 0.35);
+            background: rgba(255, 0, 108, 0.14);
             color: #ffffff;
         }
         .contact-status.is-visible {
@@ -66,19 +65,9 @@
 
     <header class="w3-container site-header">
         <h1>Christian Vazquez</h1>
-        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav-list" aria-label="Toggle navigation menu">
-            <i class="fa fa-bars" aria-hidden="true"></i> Menu
-        </button>
         <nav class="site-nav" aria-label="Primary navigation">
-            <ul id="primary-nav-list">
-                <li class="dropdown">
-                    <a href="index.html#selected-work" class="dropbtn">Gallery</a>
-                    <div class="dropdown-content">
-                        <a href="index.html#selected-work">Typography</a>
-                        <a href="index.html#selected-work">Apparel</a>
-                        <a href="index.html#selected-work">Photography</a>
-                    </div>
-                </li>
+            <ul>
+                <li><a href="index.html">Gallery</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
@@ -89,7 +78,7 @@
         <section class="w3-container w3-padding-32 w3-margin-top hero-banner">
             <h2>Contact</h2>
             <p>Reach out regarding apparel graphics, posters, branding, or design collaborations.</p>
-            <a href="index.html#selected-work" class="w3-button hero-cta">Back to Gallery</a>
+            <a href="index.html" class="w3-button hero-cta">Back to Gallery</a>
             <a href="resume.html" class="w3-button hero-cta">View Resume</a>
         </section>
 
@@ -114,7 +103,7 @@
         </section>
     </main>
 
-    <footer class="w3-container w3-center w3-padding-24 site-footer">
+    <footer class="w3-container w3-center w3-padding-24 w3-margin-top site-footer">
         <p>&copy; 2026 Christian Vazquez</p>
     </footer>
 
