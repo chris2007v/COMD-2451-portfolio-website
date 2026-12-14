@@ -2,21 +2,23 @@ body.site-body,
 body.site-body *:not(.fa) {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: bold;
+    color: #ffffff;
 }
 
 .fa {
     font-family: "FontAwesome", FontAwesome !important;
     font-weight: normal !important;
     font-style: normal !important;
+    color: inherit;
 }
 
 body.site-body {
-    background-color: #faf5f8;
+    background-color: #24161e;
     background-image:
-        radial-gradient(circle at 12% 14%, rgba(255, 0, 108, 0.24), transparent 36%),
-        radial-gradient(circle at 86% 24%, rgba(255, 0, 108, 0.18), transparent 40%),
-        radial-gradient(circle at 48% 78%, rgba(255, 0, 108, 0.14), transparent 45%);
-    color: #141113;
+        radial-gradient(circle at 12% 14%, rgba(255, 0, 108, 0.42), transparent 38%),
+        radial-gradient(circle at 86% 24%, rgba(255, 0, 108, 0.30), transparent 42%),
+        radial-gradient(circle at 48% 78%, rgba(255, 255, 255, 0.14), transparent 48%);
+    color: #ffffff;
     margin: 0;
     line-height: 1.65;
     overflow-x: hidden;
@@ -26,12 +28,12 @@ body.site-body {
     position: relative;
     z-index: 300;
     overflow: visible !important;
-    background: rgba(255, 255, 255, 0.65);
+    background: rgba(255, 255, 255, 0.14);
     backdrop-filter: blur(20px) saturate(165%);
     -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-bottom: none;
-    box-shadow: 0 8px 24px rgba(255, 0, 108, 0.10);
+    box-shadow: 0 8px 24px rgba(20, 17, 19, 0.22);
     padding: 24px 32px;
 }
 
@@ -39,7 +41,8 @@ body.site-body {
     margin: 0 0 12px 0;
     text-transform: none;
     letter-spacing: 0.5px;
-    color: #141113;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(20, 17, 19, 0.45);
 }
 
 .nav-toggle {
@@ -84,14 +87,12 @@ body.site-body {
     min-width: 190px;
     padding: 8px;
     border-radius: 12px;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.18));
+    background: rgba(255, 255, 255, 0.20);
     backdrop-filter: blur(24px) saturate(170%);
     -webkit-backdrop-filter: blur(24px) saturate(170%);
-    border: 1.5px solid rgba(255, 255, 255, 0.78);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
     border-bottom: none;
-    box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.85),
-        0 14px 30px rgba(20, 17, 19, 0.16);
+    box-shadow: 0 14px 30px rgba(20, 17, 19, 0.28);
     flex-direction: column;
     gap: 6px;
     z-index: 9999;
@@ -116,16 +117,16 @@ body.site-body {
 .nav-toggle {
     display: inline-block;
     padding: 8px 16px;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.14));
-    backdrop-filter: blur(22px) saturate(165%) brightness(1.04);
-    -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.04);
-    border: 1.5px solid rgba(255, 255, 255, 0.75);
+    background: #ff006c !important;
+    backdrop-filter: blur(20px) saturate(165%);
+    -webkit-backdrop-filter: blur(20px) saturate(165%);
+    border: 1.5px solid rgba(255, 0, 108, 0.9);
     border-bottom: none;
     border-radius: 10px;
     box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.88),
-        0 8px 22px rgba(20, 17, 19, 0.12);
-    color: #ff006c !important;
+        inset 0 1px 1px rgba(255, 255, 255, 0.35),
+        0 8px 22px rgba(255, 0, 108, 0.28);
+    color: #ffffff !important;
     text-decoration: none;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -142,9 +143,9 @@ body.site-body {
 .gallery-filter-btn.is-active,
 .site-nav li.dropdown:hover .dropbtn,
 .nav-toggle:hover {
-    background: rgba(255, 0, 108, 0.78) !important;
-    border-color: rgba(255, 255, 255, 0.9);
-    color: #ffffff !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+    color: #ff006c !important;
     text-decoration: none;
     transform: translateY(-2px);
 }
@@ -192,40 +193,56 @@ body.site-body {
 .hero-banner,
 .gallery-card,
 .resume-panel,
-.focus-band {
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.20));
-    backdrop-filter: blur(20px) saturate(165%);
-    -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: 1.5px solid rgba(255, 255, 255, 0.8);
+.focus-band,
+.contact-wrap,
+.frosted-glass {
+    position: relative;
+    --frost-x: 50%;
+    --frost-y: 50%;
+    --frost-blur: 20px;
+    background:
+        radial-gradient(
+            circle at var(--frost-x) var(--frost-y),
+            rgba(255, 255, 255, 0.34),
+            rgba(255, 255, 255, 0.14) 45%,
+            rgba(255, 0, 108, 0.14) 100%
+        ) !important;
+    backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
+    -webkit-backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
     border-bottom: none;
     border-radius: 12px;
     box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.88),
-        0 12px 30px rgba(20, 17, 19, 0.10);
-    color: #141113;
+        inset 0 1px 2px rgba(255, 255, 255, 0.45),
+        0 12px 32px rgba(20, 17, 19, 0.24);
+    color: #ffffff;
+    text-shadow: 0 1px 4px rgba(20, 17, 19, 0.45);
     overflow: hidden;
+    transition: backdrop-filter 0.25s ease, -webkit-backdrop-filter 0.25s ease;
 }
 
-.hero-banner h2,
-.hero-banner p,
-.gallery-card p,
-.focus-band p {
-    color: #141113;
+.frosted-glass.is-frosted-heavy {
+    --frost-blur: 26px;
+}
+
+.hero-banner.frosted-glass {
+    --frost-blur: 16px;
+    border-bottom: none;
 }
 
 .site-main a:not(.hero-cta) {
-    color: #ff006c;
+    color: #ffffff;
     text-decoration: none;
 }
 
 .site-main a:not(.hero-cta):hover {
-    color: #141113;
+    color: #ff006c;
     text-decoration: underline;
 }
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #ff006c;
+    outline: 3px solid #ffffff;
     outline-offset: 3px;
 }
 
@@ -237,45 +254,12 @@ button:focus-visible {
     margin-top: 10px;
     padding: 10px 14px;
     border-radius: 12px;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.40), rgba(255, 255, 255, 0.18));
+    background: rgba(255, 255, 255, 0.16);
     backdrop-filter: blur(20px) saturate(160%);
     -webkit-backdrop-filter: blur(20px) saturate(160%);
-    border: 1.5px solid rgba(255, 255, 255, 0.78);
+    border: 1.5px solid rgba(255, 255, 255, 0.35);
     border-bottom: none;
-    box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.85),
-        0 8px 22px rgba(20, 17, 19, 0.08);
-}
-
-.frosted-glass {
-    position: relative;
-    --frost-x: 50%;
-    --frost-y: 50%;
-    --frost-blur: 20px;
-    background:
-        radial-gradient(
-            circle at var(--frost-x) var(--frost-y),
-            rgba(255, 255, 255, 0.48),
-            rgba(255, 255, 255, 0.22) 48%,
-            rgba(255, 0, 108, 0.08) 100%
-        );
-    backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
-    -webkit-backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
-    border: 1.5px solid rgba(255, 255, 255, 0.82);
-    border-bottom: none;
-    box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.88),
-        0 12px 32px rgba(20, 17, 19, 0.12);
-    transition: backdrop-filter 0.25s ease, -webkit-backdrop-filter 0.25s ease;
-}
-
-.frosted-glass.is-frosted-heavy {
-    --frost-blur: 26px;
-}
-
-.hero-banner.frosted-glass {
-    --frost-blur: 14px;
-    border-bottom: none;
+    box-shadow: 0 8px 22px rgba(20, 17, 19, 0.20);
 }
 
 .focus-band .w3-row-padding {
@@ -357,7 +341,7 @@ button:focus-visible {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     flex: 0 0 auto;
-    background-color: rgba(255, 0, 108, 0.06);
+    background-color: rgba(255, 0, 108, 0.12);
 }
 
 .gallery-card > .w3-container {
@@ -371,15 +355,17 @@ button:focus-visible {
 .gallery-card h3,
 .resume-panel h2,
 .focus-band h3 {
-    color: #ff006c;
+    color: #ffffff;
     letter-spacing: 0.5px;
     margin-top: 4px;
     font-size: 1.5rem;
 }
 
 .gallery-card p,
-.focus-band p {
-    color: #141113;
+.focus-band p,
+.hero-banner h2,
+.hero-banner p {
+    color: #ffffff;
     font-size: 1.05rem;
 }
 
@@ -413,9 +399,9 @@ button:focus-visible {
     justify-content: center;
     padding: 20px;
     background:
-        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.42), rgba(255, 0, 108, 0.14) 55%, rgba(20, 17, 19, 0.35) 100%);
-    backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
-    -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.22), rgba(255, 0, 108, 0.18) 55%, rgba(20, 17, 19, 0.55) 100%);
+    backdrop-filter: blur(22px) saturate(165%) brightness(1.04);
+    -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.04);
 }
 
 .lightbox-modal.is-open,
@@ -433,14 +419,14 @@ button:focus-visible {
     padding: 22px 28px 28px;
     border-radius: 18px;
     background:
-        linear-gradient(145deg, rgba(255, 255, 255, 0.56), rgba(255, 255, 255, 0.28));
+        linear-gradient(145deg, rgba(255, 255, 255, 0.26), rgba(255, 255, 255, 0.12));
     backdrop-filter: blur(26px) saturate(170%);
     -webkit-backdrop-filter: blur(26px) saturate(170%);
-    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
     border-bottom: none;
     box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.92),
-        0 20px 55px rgba(20, 17, 19, 0.18);
+        inset 0 1px 2px rgba(255, 255, 255, 0.55),
+        0 20px 55px rgba(20, 17, 19, 0.35);
     box-sizing: border-box;
     text-align: center;
 }
@@ -452,15 +438,13 @@ button:focus-visible {
     float: right;
     padding: 8px 16px;
     border-radius: 12px;
-    border: 1.5px solid rgba(255, 255, 255, 0.78);
+    border: 1.5px solid rgba(255, 0, 108, 0.9);
     border-bottom: none;
-    background: linear-gradient(145deg, rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0.16));
-    backdrop-filter: blur(22px) saturate(165%);
-    -webkit-backdrop-filter: blur(22px) saturate(165%);
-    box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.88),
-        0 8px 20px rgba(20, 17, 19, 0.14);
-    color: #ff006c;
+    background: #ff006c;
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    box-shadow: 0 8px 20px rgba(255, 0, 108, 0.28);
+    color: #ffffff;
     font-weight: bold;
     font-size: 1rem;
     cursor: pointer;
@@ -469,8 +453,8 @@ button:focus-visible {
 
 .lightbox-close:hover,
 #inline-lightbox-close:hover {
-    background: rgba(255, 0, 108, 0.82);
-    color: #ffffff;
+    background: #ffffff;
+    color: #ff006c;
     transform: translateY(-1px);
 }
 
@@ -483,7 +467,7 @@ button:focus-visible {
     margin: 12px auto 18px;
     border-radius: 12px;
     object-fit: contain;
-    box-shadow: 0 14px 36px rgba(20, 17, 19, 0.16);
+    box-shadow: 0 14px 36px rgba(20, 17, 19, 0.28);
 }
 
 .lightbox-caption,
@@ -492,12 +476,13 @@ button:focus-visible {
 #inline-lightbox-title,
 #inline-lightbox-desc {
     text-align: center;
+    color: #ffffff;
 }
 
 .lightbox-caption h3,
 #inline-lightbox-title {
     margin: 0 0 6px;
-    color: #ff006c;
+    color: #ffffff;
     font-size: 1.5rem;
 }
 
@@ -505,12 +490,12 @@ button:focus-visible {
 #inline-lightbox-desc {
     margin: 0 auto;
     max-width: 70ch;
-    color: #141113;
+    color: #ffffff;
     font-size: 1.05rem;
 }
 
 .accent-text {
-    color: #ff006c;
+    color: #ffffff;
 }
 
 .accent-tag {
@@ -519,15 +504,15 @@ button:focus-visible {
 }
 
 .divider-line {
-    border-color: rgba(255, 0, 108, 0.22);
+    border-color: rgba(255, 255, 255, 0.25);
 }
 
 .site-footer {
-    background-color: rgba(255, 255, 255, 0.65);
+    background-color: rgba(255, 255, 255, 0.14);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: none;
     border-top: none;
-    color: #3a3237;
+    color: #ffffff;
     font-size: 0.95rem;
 }
