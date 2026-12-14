@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=27">
+    <link rel="stylesheet" href="css/my-styles.css?v=28">
     <style>
         .contact-confirmation-box {
             display: none;
@@ -14,7 +14,6 @@
             padding: 12px 16px;
             border-radius: 8px;
             border: 1.5px solid rgba(255, 0, 108, 0.35);
-            border-bottom: 3px solid #ff006c;
             background-color: rgba(255, 255, 255, 0.94);
             color: #141113;
         }
@@ -44,7 +43,7 @@
         <nav class="site-nav" aria-label="Primary navigation">
             <ul id="primary-nav-list">
                 <li class="dropdown">
-                    <a href="index.html" class="dropbtn" aria-current="page">Gallery</a>
+                    <a href="#selected-work" class="dropbtn" data-filter="all" aria-current="page">Gallery</a>
                     <div class="dropdown-content">
                         <a href="#selected-work" data-filter="typography">Typography</a>
                         <a href="#selected-work" data-filter="apparel">Apparel</a>
@@ -250,6 +249,7 @@
 
             const filterButtons = document.querySelectorAll(".gallery-filter-btn");
             const dropdownLinks = document.querySelectorAll(".dropdown-content a[data-filter]");
+            const galleryTopLink = document.querySelector(".dropbtn[data-filter]");
             const galleryCols = document.querySelectorAll("#gallery-strip > .w3-col");
 
             function applyGalleryFilter(category, shouldScroll) {
@@ -285,6 +285,13 @@
                     applyGalleryFilter(link.getAttribute("data-filter"), true);
                 });
             });
+
+            if (galleryTopLink) {
+                galleryTopLink.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    applyGalleryFilter("all", true);
+                });
+            }
 
             const lightbox = document.getElementById("inline-lightbox");
             const closeBtn = document.getElementById("inline-lightbox-close");
