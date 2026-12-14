@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=23">
+    <link rel="stylesheet" href="css/my-styles.css?v=24">
     <style>
         .contact-confirmation-box {
             display: none;
@@ -73,23 +73,20 @@
             float: right;
             padding: 8px 16px;
             border-radius: 12px;
-            border: 1.5px solid rgba(255, 255, 255, 0.72);
-            border-left: 3px solid #ff006c;
-            background:
-                linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.12));
-            backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
-            -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
+            border: 1.5px solid rgba(255, 255, 255, 0.78);
+            background: linear-gradient(145deg, rgba(255, 0, 108, 0.78), rgba(255, 0, 108, 0.52));
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
             box-shadow:
                 inset 0 1px 1px rgba(255, 255, 255, 0.75),
-                0 10px 24px rgba(20, 17, 19, 0.16);
+                0 8px 20px rgba(255, 0, 108, 0.22);
             color: #ffffff;
-            text-shadow: 0 1px 3px rgba(20, 17, 19, 0.35);
             font-weight: bold;
             cursor: pointer;
             transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
         }
         #inline-lightbox-close:hover {
-            background: rgba(255, 0, 108, 0.72);
+            background: #ff006c;
             color: #ffffff;
             transform: translateY(-1px);
         }
@@ -112,8 +109,7 @@
         #inline-lightbox-desc {
             margin: 0 auto;
             max-width: 70ch;
-            color: #ffffff;
-            text-shadow: 0 1px 4px rgba(20, 17, 19, 0.45);
+            color: #141113;
             font-size: 1.05rem;
             text-align: center;
         }
@@ -147,4 +143,302 @@
             <h2>Apparel, Typography &amp; Visual Identity</h2>
             <p>Work by Christian Vazquez across garment graphics, posters, and photography.</p>
             <a href="resume.html" class="w3-button hero-cta">View Resume</a>
-            <a href="mailto:cdravenv@gmail.com?subject=Portfolio%20Inquiry" id="
+            <a href="mailto:cdravenv@gmail.com?subject=Portfolio%20Inquiry" id="quick-contact-btn" class="w3-button hero-cta">Email cdravenv@gmail.com</a>
+            <button type="button" id="copy-address-btn" class="w3-button hero-cta">Copy Email</button>
+
+            <div id="email-status" class="contact-confirmation-box" role="status" aria-live="polite">
+                <span id="email-status-msg"></span>
+                <a href="contact.html">Open full contact form</a>
+            </div>
+        </section>
+
+        <div id="selected-work" class="w3-container w3-padding-16">
+            <h2>Selected Work</h2>
+            <p>Click any piece to view it larger on this page.</p>
+            <div class="gallery-subbar" role="toolbar" aria-label="Filter gallery by category">
+                <button type="button" class="gallery-filter-btn is-active" data-filter="all">All</button>
+                <button type="button" class="gallery-filter-btn" data-filter="typography">Typography</button>
+                <button type="button" class="gallery-filter-btn" data-filter="apparel">Apparel</button>
+                <button type="button" class="gallery-filter-btn" data-filter="photography">Photography</button>
+            </div>
+        </div>
+
+        <section class="w3-row-padding" id="gallery-strip">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/cd07.jpg" aria-label="View CD07 larger">
+                        <img src="assets/cd07-300dpi.jpg" alt="CD07 graphic" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>CD07</h3>
+                        <p>Apparel graphic design.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/deadly-peace.jpg" aria-label="View Deadly Peace larger">
+                        <img src="assets/deadly-peace-300dpi.jpg" alt="Deadly Peace graphic" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Deadly Peace</h3>
+                        <p>Graphic design.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/love.jpg" aria-label="View Love larger">
+                        <img src="assets/love-300dpi.jpg" alt="Love graphic" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Love</h3>
+                        <p>Graphic design.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/hooded-portrait.jpg" aria-label="View Hooded Portrait larger">
+                        <img src="assets/hooded-portrait-300dpi.jpg" alt="Hooded portrait" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Hooded Portrait</h3>
+                        <p>Photography and digital editing.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/neon-light-portrait.jpg" aria-label="View Neon Light Portrait larger">
+                        <img src="assets/neon-light-portrait-300dpi.jpg" alt="Neon light portrait" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Neon Light Portrait</h3>
+                        <p>Photography and digital editing.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/studio-portrait.jpg" aria-label="View Studio Portrait larger">
+                        <img src="assets/studio-portrait-300dpi.jpg" alt="Studio portrait" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Studio Portrait</h3>
+                        <p>Photography and digital editing.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/takashi-murakami-poster.jpg" aria-label="View Takashi Murakami Poster larger">
+                        <img src="assets/takashi-murakami-poster-300dpi.jpg" alt="Takashi Murakami poster" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Takashi Murakami Poster</h3>
+                        <p>Exhibition poster design.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/spookfest-poster.jpg" aria-label="View Spookfest Poster larger">
+                        <img src="assets/spookfest-poster-300dpi.jpg" alt="Spookfest poster" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>Spookfest Poster</h3>
+                        <p>Poster design.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+                <div class="w3-card gallery-card">
+                    <button type="button" class="gallery-trigger" data-full-src="assets/red-across-the-globe.jpg" aria-label="View RED Across the Globe larger">
+                        <img src="assets/red-across-the-globe-300dpi.jpg" alt="RED Across the Globe poster" class="gallery-img">
+                    </button>
+                    <div class="w3-container">
+                        <h3>RED Across the Globe</h3>
+                        <p>Typography and poster design.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="w3-container w3-padding-32 w3-margin-top focus-band">
+            <div class="w3-row-padding">
+                <div class="w3-col s12 m6">
+                    <h3>Creative Direction</h3>
+                    <p>Focused on visual identity, apparel graphics, and campaign visuals for streetwear, fashion, and music.</p>
+                </div>
+                <div class="w3-col s12 m6">
+                    <h3>Process and Tools</h3>
+                    <p>Built across Photoshop, Illustrator, InDesign, Blender, and home screen printing.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w3-container w3-center w3-padding-24 site-footer">
+        <p>&copy; 2026 Christian Vazquez</p>
+    </footer>
+
+    <div id="inline-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+        <div id="inline-lightbox-box">
+            <button type="button" id="inline-lightbox-close" aria-label="Close preview">&times; Close</button>
+            <img id="inline-lightbox-img" src="" alt="">
+            <h3 id="inline-lightbox-title"></h3>
+            <p id="inline-lightbox-desc"></p>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const emailAddr = "cdravenv@gmail.com";
+            const quickEmailBtn = document.getElementById("quick-contact-btn");
+            const copyEmailBtn = document.getElementById("copy-address-btn");
+            const statusBox = document.getElementById("email-status");
+            const statusMsg = document.getElementById("email-status-msg");
+
+            if (quickEmailBtn) {
+                quickEmailBtn.addEventListener("click", function () {
+                    statusMsg.textContent = "Confirmation: Opening an email draft to " + emailAddr + ". ";
+                    statusBox.classList.add("is-visible");
+                });
+            }
+
+            if (copyEmailBtn) {
+                copyEmailBtn.addEventListener("click", function () {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(emailAddr).then(function () {
+                            statusMsg.textContent = "Confirmation: Copied " + emailAddr + " to your clipboard. ";
+                            statusBox.classList.add("is-visible");
+                        });
+                    } else {
+                        statusMsg.textContent = "Confirmation: Direct email is " + emailAddr + ". ";
+                        statusBox.classList.add("is-visible");
+                    }
+                });
+            }
+
+            const filterButtons = document.querySelectorAll(".gallery-filter-btn");
+            const dropdownLinks = document.querySelectorAll(".dropdown-content a[data-filter]");
+            const galleryCols = document.querySelectorAll("#gallery-strip > .w3-col");
+
+            function applyGalleryFilter(category, shouldScroll) {
+                const target = category || "all";
+                galleryCols.forEach(function (col) {
+                    const colCat = col.getAttribute("data-category");
+                    const show = target === "all" || colCat === target;
+                    col.style.display = show ? "flex" : "none";
+                });
+
+                filterButtons.forEach(function (btn) {
+                    const active = btn.getAttribute("data-filter") === target;
+                    btn.classList.toggle("is-active", active);
+                });
+
+                if (shouldScroll) {
+                    const heading = document.getElementById("selected-work");
+                    if (heading) {
+                        heading.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
+                }
+            }
+
+            filterButtons.forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    applyGalleryFilter(btn.getAttribute("data-filter"), false);
+                });
+            });
+
+            dropdownLinks.forEach(function (link) {
+                link.addEventListener("click", function (event) {
+                    event.preventDefault();
+                    applyGalleryFilter(link.getAttribute("data-filter"), true);
+                });
+            });
+
+            const lightbox = document.getElementById("inline-lightbox");
+            const closeBtn = document.getElementById("inline-lightbox-close");
+            const lbImg = document.getElementById("inline-lightbox-img");
+            const lbTitle = document.getElementById("inline-lightbox-title");
+            const lbDesc = document.getElementById("inline-lightbox-desc");
+            let triggerBeforeOpen = null;
+
+            function openModal(trigger) {
+                if (!lightbox || !lbImg) return;
+                const card = trigger.closest(".gallery-card");
+                const img = trigger.querySelector("img") || (card ? card.querySelector("img") : null);
+                const h3 = card ? card.querySelector("h3") : null;
+                const p = card ? card.querySelector("p") : null;
+                const fullSrc = trigger.getAttribute("data-full-src") || trigger.getAttribute("href");
+                const thumbSrc = img ? img.getAttribute("src") : "";
+
+                triggerBeforeOpen = trigger;
+                lbImg.onerror = function () {
+                    if (thumbSrc && lbImg.getAttribute("src") !== thumbSrc) {
+                        lbImg.src = thumbSrc;
+                    }
+                };
+                lbImg.src = fullSrc || thumbSrc;
+                lbImg.alt = img ? img.alt : "";
+                if (lbTitle) lbTitle.textContent = h3 ? h3.textContent : "";
+                if (lbDesc) lbDesc.textContent = p ? p.textContent : "";
+
+                lightbox.style.display = "flex";
+                lightbox.classList.add("is-open");
+                lightbox.setAttribute("aria-hidden", "false");
+                if (closeBtn) closeBtn.focus();
+            }
+
+            function closeModal() {
+                if (!lightbox) return;
+                lightbox.style.display = "none";
+                lightbox.classList.remove("is-open");
+                lightbox.setAttribute("aria-hidden", "true");
+                if (lbImg) lbImg.src = "";
+                if (triggerBeforeOpen) {
+                    triggerBeforeOpen.focus();
+                    triggerBeforeOpen = null;
+                }
+            }
+
+            document.addEventListener("click", function (event) {
+                const trigger = event.target.closest(".gallery-trigger, .gallery-card a");
+                if (!trigger) return;
+                event.preventDefault();
+                openModal(trigger);
+            });
+
+            if (closeBtn) {
+                closeBtn.addEventListener("click", closeModal);
+            }
+
+            if (lightbox) {
+                lightbox.addEventListener("click", function (event) {
+                    if (event.target === lightbox) {
+                        closeModal();
+                    }
+                });
+            }
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
+                    closeModal();
+                }
+            });
+        })();
+    </script>
+    <script src="js/frost-effect.js"></script>
+
+</body>
+</html>
