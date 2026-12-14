@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=39">
+    <link rel="stylesheet" href="css/my-styles.css?v=42">
     <style>
         .gallery-trigger {
             display: block;
@@ -25,19 +25,9 @@
 
     <header class="w3-container site-header">
         <h1>Christian Vazquez</h1>
-        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav-list" aria-label="Toggle navigation menu">
-            <i class="fa fa-bars" aria-hidden="true"></i> Menu
-        </button>
         <nav class="site-nav" aria-label="Primary navigation">
-            <ul id="primary-nav-list">
-                <li class="dropdown">
-                    <a href="index.html#selected-work" class="dropbtn" data-filter="all" aria-current="page">Gallery</a>
-                    <div class="dropdown-content">
-                        <a href="index.html#selected-work" data-filter="typography">Typography</a>
-                        <a href="index.html#selected-work" data-filter="apparel">Apparel</a>
-                        <a href="index.html#selected-work" data-filter="photography">Photography</a>
-                    </div>
-                </li>
+            <ul>
+                <li><a href="index.html" aria-current="page">Gallery</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
@@ -52,19 +42,13 @@
             <a href="contact.html" class="w3-button hero-cta">Contact</a>
         </section>
 
-        <div id="selected-work" class="w3-container w3-padding-16">
+        <div class="w3-container w3-padding-16 hero-banner w3-margin-top">
             <h2>Selected Work</h2>
-            <p>Click any piece to view it larger on this page.</p>
-            <div class="gallery-subbar" role="toolbar" aria-label="Filter gallery by category">
-                <button type="button" class="gallery-filter-btn is-active" data-filter="all">All</button>
-                <button type="button" class="gallery-filter-btn" data-filter="typography">Typography</button>
-                <button type="button" class="gallery-filter-btn" data-filter="apparel">Apparel</button>
-                <button type="button" class="gallery-filter-btn" data-filter="photography">Photography</button>
-            </div>
+            <p>Click any piece to open the full image.</p>
         </div>
 
-        <section class="w3-row-padding" id="gallery-strip">
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+        <section class="w3-row-padding">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/cd07.jpg" aria-label="View CD07 larger">
                         <img src="assets/cd07-300dpi.jpg" alt="CD07 graphic" class="gallery-img">
@@ -76,7 +60,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/deadly-peace.jpg" aria-label="View Deadly Peace larger">
                         <img src="assets/deadly-peace-300dpi.jpg" alt="Deadly Peace graphic" class="gallery-img">
@@ -88,7 +72,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/love.jpg" aria-label="View Love larger">
                         <img src="assets/love-300dpi.jpg" alt="Love graphic" class="gallery-img">
@@ -100,7 +84,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/hooded-portrait.jpg" aria-label="View Hooded Portrait larger">
                         <img src="assets/hooded-portrait-300dpi.jpg" alt="Hooded portrait" class="gallery-img">
@@ -112,7 +96,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/neon-light-portrait.jpg" aria-label="View Neon Light Portrait larger">
                         <img src="assets/neon-light-portrait-300dpi.jpg" alt="Neon light portrait" class="gallery-img">
@@ -124,7 +108,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/studio-portrait.jpg" aria-label="View Studio Portrait larger">
                         <img src="assets/studio-portrait-300dpi.jpg" alt="Studio portrait" class="gallery-img">
@@ -136,7 +120,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/takashi-murakami-poster.jpg" aria-label="View Takashi Murakami Poster larger">
                         <img src="assets/takashi-murakami-poster-300dpi.jpg" alt="Takashi Murakami poster" class="gallery-img">
@@ -148,7 +132,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/spookfest-poster.jpg" aria-label="View Spookfest Poster larger">
                         <img src="assets/spookfest-poster-300dpi.jpg" alt="Spookfest poster" class="gallery-img">
@@ -160,7 +144,7 @@
                 </div>
             </article>
 
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
+            <article class="w3-col s12 m4 l4 w3-margin-bottom">
                 <div class="w3-card gallery-card">
                     <button type="button" class="gallery-trigger" data-full-src="assets/red-across-the-globe.jpg" aria-label="View RED Across the Globe larger">
                         <img src="assets/red-across-the-globe-300dpi.jpg" alt="RED Across the Globe poster" class="gallery-img">
@@ -187,7 +171,7 @@
         </section>
     </main>
 
-    <footer class="w3-container w3-center w3-padding-24 site-footer">
+    <footer class="w3-container w3-center w3-padding-24 w3-margin-top site-footer">
         <p>&copy; 2026 Christian Vazquez</p>
     </footer>
 
@@ -202,52 +186,6 @@
 
     <script>
         (function () {
-            const filterButtons = document.querySelectorAll(".gallery-filter-btn");
-            const dropdownLinks = document.querySelectorAll(".dropdown-content a[data-filter]");
-            const galleryTopLink = document.querySelector(".dropbtn[data-filter]");
-            const galleryCols = document.querySelectorAll("#gallery-strip > .w3-col");
-
-            function applyGalleryFilter(category, shouldScroll) {
-                const target = category || "all";
-                galleryCols.forEach(function (col) {
-                    const colCat = col.getAttribute("data-category");
-                    const show = target === "all" || colCat === target;
-                    col.style.display = show ? "flex" : "none";
-                });
-
-                filterButtons.forEach(function (btn) {
-                    const active = btn.getAttribute("data-filter") === target;
-                    btn.classList.toggle("is-active", active);
-                });
-
-                if (shouldScroll) {
-                    const heading = document.getElementById("selected-work");
-                    if (heading) {
-                        heading.scrollIntoView({ behavior: "smooth", block: "start" });
-                    }
-                }
-            }
-
-            filterButtons.forEach(function (btn) {
-                btn.addEventListener("click", function () {
-                    applyGalleryFilter(btn.getAttribute("data-filter"), false);
-                });
-            });
-
-            dropdownLinks.forEach(function (link) {
-                link.addEventListener("click", function (event) {
-                    event.preventDefault();
-                    applyGalleryFilter(link.getAttribute("data-filter"), true);
-                });
-            });
-
-            if (galleryTopLink) {
-                galleryTopLink.addEventListener("click", function (event) {
-                    event.preventDefault();
-                    applyGalleryFilter("all", true);
-                });
-            }
-
             const lightbox = document.getElementById("inline-lightbox");
             const closeBtn = document.getElementById("inline-lightbox-close");
             const lbImg = document.getElementById("inline-lightbox-img");
@@ -275,7 +213,6 @@
                 if (lbTitle) lbTitle.textContent = h3 ? h3.textContent : "";
                 if (lbDesc) lbDesc.textContent = p ? p.textContent : "";
 
-                lightbox.style.display = "flex";
                 lightbox.classList.add("is-open");
                 lightbox.setAttribute("aria-hidden", "false");
                 if (closeBtn) closeBtn.focus();
@@ -283,7 +220,6 @@
 
             function closeModal() {
                 if (!lightbox) return;
-                lightbox.style.display = "none";
                 lightbox.classList.remove("is-open");
                 lightbox.setAttribute("aria-hidden", "true");
                 if (lbImg) lbImg.src = "";
@@ -300,18 +236,12 @@
                 openModal(trigger);
             });
 
-            if (closeBtn) {
-                closeBtn.addEventListener("click", closeModal);
-            }
-
+            if (closeBtn) closeBtn.addEventListener("click", closeModal);
             if (lightbox) {
                 lightbox.addEventListener("click", function (event) {
-                    if (event.target === lightbox) {
-                        closeModal();
-                    }
+                    if (event.target === lightbox) closeModal();
                 });
             }
-
             document.addEventListener("keydown", function (event) {
                 if (event.key === "Escape" && lightbox && lightbox.classList.contains("is-open")) {
                     closeModal();
