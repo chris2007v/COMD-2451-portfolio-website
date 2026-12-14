@@ -6,22 +6,8 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=29">
+    <link rel="stylesheet" href="css/my-styles.css?v=30">
     <style>
-        .contact-confirmation-box {
-            display: none;
-            margin-top: 14px;
-            padding: 12px 16px;
-            border-radius: 8px;
-            border: 1.5px solid rgba(255, 255, 255, 0.78);
-            background: rgba(255, 255, 255, 0.55);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            color: #141113;
-        }
-        .contact-confirmation-box.is-visible {
-            display: block;
-        }
         .gallery-trigger {
             display: block;
             width: 100%;
@@ -45,11 +31,11 @@
         <nav class="site-nav" aria-label="Primary navigation">
             <ul id="primary-nav-list">
                 <li class="dropdown">
-                    <a href="#selected-work" class="dropbtn" data-filter="all" aria-current="page">Gallery</a>
+                    <a href="index.html#selected-work" class="dropbtn" data-filter="all" aria-current="page">Gallery</a>
                     <div class="dropdown-content">
-                        <a href="#selected-work" data-filter="typography">Typography</a>
-                        <a href="#selected-work" data-filter="apparel">Apparel</a>
-                        <a href="#selected-work" data-filter="photography">Photography</a>
+                        <a href="index.html#selected-work" data-filter="typography">Typography</a>
+                        <a href="index.html#selected-work" data-filter="apparel">Apparel</a>
+                        <a href="index.html#selected-work" data-filter="photography">Photography</a>
                     </div>
                 </li>
                 <li><a href="resume.html">Resume</a></li>
@@ -63,13 +49,7 @@
             <h2>Apparel, Typography &amp; Visual Identity</h2>
             <p>Work by Christian Vazquez across garment graphics, posters, and photography.</p>
             <a href="resume.html" class="w3-button hero-cta">View Resume</a>
-            <a href="mailto:cdravenv@gmail.com?subject=Portfolio%20Inquiry" id="quick-contact-btn" class="w3-button hero-cta">Email cdravenv@gmail.com</a>
-            <button type="button" id="copy-address-btn" class="w3-button hero-cta">Copy Email</button>
-
-            <div id="email-status" class="contact-confirmation-box" role="status" aria-live="polite">
-                <span id="email-status-msg"></span>
-                <a href="contact.html">Open full contact form</a>
-            </div>
+            <a href="contact.html" class="w3-button hero-cta">Contact</a>
         </section>
 
         <div id="selected-work" class="w3-container w3-padding-16">
@@ -222,33 +202,6 @@
 
     <script>
         (function () {
-            const emailAddr = "cdravenv@gmail.com";
-            const quickEmailBtn = document.getElementById("quick-contact-btn");
-            const copyEmailBtn = document.getElementById("copy-address-btn");
-            const statusBox = document.getElementById("email-status");
-            const statusMsg = document.getElementById("email-status-msg");
-
-            if (quickEmailBtn) {
-                quickEmailBtn.addEventListener("click", function () {
-                    statusMsg.textContent = "Confirmation: Opening an email draft to " + emailAddr + ". ";
-                    statusBox.classList.add("is-visible");
-                });
-            }
-
-            if (copyEmailBtn) {
-                copyEmailBtn.addEventListener("click", function () {
-                    if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(emailAddr).then(function () {
-                            statusMsg.textContent = "Confirmation: Copied " + emailAddr + " to your clipboard. ";
-                            statusBox.classList.add("is-visible");
-                        });
-                    } else {
-                        statusMsg.textContent = "Confirmation: Direct email is " + emailAddr + ". ";
-                        statusBox.classList.add("is-visible");
-                    }
-                });
-            }
-
             const filterButtons = document.querySelectorAll(".gallery-filter-btn");
             const dropdownLinks = document.querySelectorAll(".dropdown-content a[data-filter]");
             const galleryTopLink = document.querySelector(".dropbtn[data-filter]");
