@@ -6,7 +6,7 @@
     <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=60">
+    <link rel="stylesheet" href="css/my-styles.css?v=66">
     <style>
         .contact-wrap {
             max-width: 720px;
@@ -48,6 +48,12 @@
             min-height: 130px;
             resize: vertical;
         }
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
         .contact-status {
             display: none;
             margin-top: 16px;
@@ -68,27 +74,12 @@
         <h1>Christian Vazquez</h1>
         <nav class="site-nav" aria-label="Primary navigation">
             <ul>
-                <li class="nav-dropdown">
-                    <a href="index.html" aria-haspopup="true" aria-expanded="false">Gallery</a>
-                    <div class="nav-dropdown-menu" aria-label="Gallery categories">
-                        <div class="nav-dropdown-group">
-                            <span class="nav-dropdown-heading">Apparel</span>
-                            <a href="index.html#cd07">cd07</a>
-                            <a href="index.html#love">love</a>
-                            <a href="index.html#deadlypeace">deadlypeace</a>
-                        </div>
-                        <div class="nav-dropdown-group">
-                            <span class="nav-dropdown-heading">Typography</span>
-                            <a href="index.html#red">red</a>
-                            <a href="index.html#murakami">murakami</a>
-                            <a href="index.html#spookfest">spookfest</a>
-                        </div>
-                        <div class="nav-dropdown-group">
-                            <span class="nav-dropdown-heading">Photography</span>
-                            <a href="index.html#neonlight">neonlight</a>
-                            <a href="index.html#studioportrait">studioportrait</a>
-                            <a href="index.html#hoodedportrait">hoodedportrait</a>
-                        </div>
+                <li class="nav-dropdown" id="gallery-dropdown">
+                    <a href="index.html" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Gallery</a>
+                    <div class="nav-dropdown-menu" id="gallery-dropdown-menu" aria-label="Gallery sections">
+                        <a href="index.html#apparel-section">Apparel</a>
+                        <a href="index.html#typography-section">Typography</a>
+                        <a href="index.html#photography-section">Photography</a>
                     </div>
                 </li>
                 <li><a href="resume.html">Resume</a></li>
@@ -98,13 +89,6 @@
     </header>
 
     <main class="w3-content site-main">
-        <section class="w3-container w3-padding-32 w3-margin-top hero-banner">
-            <h2>Contact</h2>
-            <p>Reach out regarding apparel graphics, posters, branding, or design collaborations.</p>
-            <a href="index.html" class="w3-button hero-cta">Back to Gallery</a>
-            <a href="resume.html" class="w3-button hero-cta">View Resume</a>
-        </section>
-
         <section class="contact-wrap" aria-label="Contact form">
             <form id="portfolio-contact-form">
                 <div class="contact-field">
@@ -119,7 +103,12 @@
                     <label for="sender-message">Message</label>
                     <textarea id="sender-message" name="message" required placeholder="Share details about your project..."></textarea>
                 </div>
-                <button type="submit" class="w3-button hero-cta">Send Email</button>
+                <div class="contact-actions">
+                    <button type="submit" class="w3-button hero-cta">Send Email</button>
+                    <a href="https://www.instagram.com/christiandravenv/" target="_blank" rel="noopener noreferrer" class="w3-button hero-cta">
+                        <i class="fa fa-instagram w3-margin-right" aria-hidden="true"></i>Instagram
+                    </a>
+                </div>
             </form>
 
             <div id="contact-form-status" class="contact-status" role="status" aria-live="polite"></div>
@@ -135,16 +124,4 @@
             const form = document.getElementById("portfolio-contact-form");
             const status = document.getElementById("contact-form-status");
             if (form && status) {
-                form.addEventListener("submit", function (event) {
-                    event.preventDefault();
-                    const nameVal = document.getElementById("sender-name").value.trim() || "there";
-                    status.textContent = "Thanks, " + nameVal + " — your inquiry has been received";
-                    status.classList.add("is-visible");
-                    form.reset();
-                });
-            }
-        })();
-    </script>
-    <script src="js/frost-effect.js"></script>
-</body>
-</html>
+                form.addEventListener
