@@ -6,7 +6,7 @@
     <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=14">
+    <link rel="stylesheet" href="css/my-styles.css?v=15">
     <style>
         .contact-wrap {
             max-width: 680px;
@@ -86,8 +86,11 @@
 
     <header class="w3-container site-header">
         <h1>Christian Vazquez</h1>
+        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav-list" aria-label="Toggle navigation menu">
+            <i class="fa fa-bars" aria-hidden="true"></i> Menu
+        </button>
         <nav class="site-nav" aria-label="Primary navigation">
-            <ul>
+            <ul id="primary-nav-list">
                 <li><a href="index.html">Gallery</a></li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
@@ -201,5 +204,6 @@
             });
         })();
     </script>
+    <script src="js/frost-effect.js"></script>
 </body>
 </html>
