@@ -1,84 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Contact | Christian Vazquez</title>
+    <title>Christian Vazquez | Contact</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=15">
+    <link rel="stylesheet" href="css/my-styles.css?v=30">
     <style>
         .contact-wrap {
-            max-width: 680px;
-            margin: 36px auto 56px;
-            padding: 32px;
-        }
-        .contact-wrap h2 {
-            margin-top: 0;
-            margin-bottom: 6px;
-            font-size: 2rem;
-        }
-        .contact-sub {
-            margin-top: 0;
-            margin-bottom: 24px;
-            font-size: 1rem;
-            font-weight: normal;
-            color: #3a3237;
+            max-width: 720px;
+            margin: 24px auto;
+            padding: 26px 30px;
+            border-radius: 12px;
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.20));
+            backdrop-filter: blur(20px) saturate(165%);
+            -webkit-backdrop-filter: blur(20px) saturate(165%);
+            border: 1.5px solid rgba(255, 255, 255, 0.8);
+            box-shadow:
+                inset 0 1px 2px rgba(255, 255, 255, 0.88),
+                0 12px 30px rgba(20, 17, 19, 0.10);
         }
         .contact-field {
-            margin-bottom: 18px;
+            margin-bottom: 16px;
         }
         .contact-field label {
             display: block;
-            width: 100%;
-            margin-bottom: 7px;
-            font-size: 0.95rem;
+            margin-bottom: 6px;
             color: #141113;
         }
-        .contact-input,
-        .contact-textarea {
-            display: block;
+        .contact-field input,
+        .contact-field textarea {
             width: 100%;
-            padding: 12px 14px;
-            font-size: 1rem;
-            font-weight: normal;
-            line-height: 1.4;
-            color: #141113;
-            background-color: #ffffff;
-            border: 1.5px solid #ff006c;
-            border-radius: 8px;
             box-sizing: border-box;
+            padding: 10px 14px;
+            border-radius: 10px;
+            border: 1.5px solid rgba(255, 255, 255, 0.85);
+            background: rgba(255, 255, 255, 0.72);
+            color: #141113;
+            font-family: inherit;
         }
-        .contact-textarea {
-            min-height: 140px;
+        .contact-field textarea {
+            min-height: 130px;
             resize: vertical;
         }
-        .contact-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 22px;
-        }
-        .contact-actions .hero-cta {
-            margin-top: 0;
-            font-size: 0.95rem;
-            padding: 10px 18px;
-        }
-        .contact-confirm {
+        .contact-status {
             display: none;
-            margin-top: 22px;
-            padding: 16px 18px;
-            border-radius: 8px;
-            border: 1.5px solid #ff006c;
-            background-color: rgba(255, 0, 108, 0.07);
-            font-size: 0.95rem;
-            font-weight: normal;
+            margin-top: 16px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.78);
+            border: 1.5px solid rgba(255, 0, 108, 0.45);
+            color: #141113;
         }
-        .contact-confirm.is-visible {
+        .contact-status.is-visible {
             display: block;
-        }
-        .contact-confirm p {
-            margin: 0;
         }
     </style>
 </head>
@@ -91,7 +67,14 @@
         </button>
         <nav class="site-nav" aria-label="Primary navigation">
             <ul id="primary-nav-list">
-                <li><a href="index.html">Gallery</a></li>
+                <li class="dropdown">
+                    <a href="index.html#selected-work" class="dropbtn">Gallery</a>
+                    <div class="dropdown-content">
+                        <a href="index.html#selected-work">Typography</a>
+                        <a href="index.html#selected-work">Apparel</a>
+                        <a href="index.html#selected-work">Photography</a>
+                    </div>
+                </li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
@@ -99,44 +82,31 @@
     </header>
 
     <main class="w3-content site-main">
-        <section class="w3-card gallery-card contact-wrap">
+        <section class="w3-container w3-padding-32 w3-margin-top hero-banner">
             <h2>Contact</h2>
-            <p class="contact-sub">Send a message to <strong>cdravenv@gmail.com</strong>.</p>
+            <p>Reach out regarding apparel graphics, posters, branding, or design collaborations.</p>
+            <a href="index.html#selected-work" class="w3-button hero-cta">Back to Gallery</a>
+            <a href="resume.html" class="w3-button hero-cta">View Resume</a>
+        </section>
 
-            <form id="web3forms-contact-form" action="https://api.web3forms.com/submit" method="POST">
-                <input type="hidden" name="access_key" value="fda8c9f2-560d-430e-85ad-c5ffa6057f71">
-                <input type="hidden" name="from_name" value="Christian Vazquez Portfolio">
-                <input type="checkbox" name="botcheck" style="display: none;">
-
+        <section class="contact-wrap" aria-label="Contact form">
+            <form id="portfolio-contact-form">
                 <div class="contact-field">
-                    <label for="sender-name">Your Name</label>
-                    <input type="text" id="sender-name" name="name" class="contact-input" required>
+                    <label for="sender-name">Name</label>
+                    <input type="text" id="sender-name" name="name" required placeholder="Your name">
                 </div>
-
                 <div class="contact-field">
-                    <label for="sender-email">Your Email</label>
-                    <input type="email" id="sender-email" name="email" class="contact-input" required>
+                    <label for="project-type">Project / Topic</label>
+                    <input type="text" id="project-type" name="topic" required placeholder="Apparel, poster, branding, or collaboration">
                 </div>
-
-                <div class="contact-field">
-                    <label for="sender-subject">Subject</label>
-                    <input type="text" id="sender-subject" name="subject" class="contact-input" placeholder="Commission / Brand / Inquiry" required>
-                </div>
-
                 <div class="contact-field">
                     <label for="sender-message">Message</label>
-                    <textarea id="sender-message" name="message" class="contact-textarea" required></textarea>
+                    <textarea id="sender-message" name="message" required placeholder="Share details about your project..."></textarea>
                 </div>
-
-                <div class="contact-actions">
-                    <button type="submit" id="send-form-btn" class="hero-cta">Send Message</button>
-                    <button type="button" id="copy-email-btn" class="hero-cta">Copy cdravenv@gmail.com</button>
-                </div>
+                <button type="submit" class="w3-button hero-cta">Send Note</button>
             </form>
 
-            <div id="contact-confirmation" class="contact-confirm" role="status" aria-live="polite">
-                <p id="confirmation-text"></p>
-            </div>
+            <div id="contact-form-status" class="contact-status" role="status" aria-live="polite"></div>
         </section>
     </main>
 
@@ -146,62 +116,17 @@
 
     <script>
         (function () {
-            const recipient = "cdravenv@gmail.com";
-            const form = document.getElementById("web3forms-contact-form");
-            const submitBtn = document.getElementById("send-form-btn");
-            const copyBtn = document.getElementById("copy-email-btn");
-            const confirmation = document.getElementById("contact-confirmation");
-            const confirmationText = document.getElementById("confirmation-text");
-
-            form.addEventListener("submit", async function (event) {
-                event.preventDefault();
-
-                const originalText = submitBtn.textContent;
-                submitBtn.disabled = true;
-                submitBtn.textContent = "Sending...";
-
-                const formData = new FormData(form);
-
-                try {
-                    const response = await fetch("https://api.web3forms.com/submit", {
-                        method: "POST",
-                        body: formData
-                    });
-                    const data = await response.json();
-
-                    if (data.success) {
-                        confirmationText.textContent =
-                            "Confirmation: Your message has been sent to " + recipient + ".";
-                        confirmation.classList.add("is-visible");
-                        form.reset();
-                    } else {
-                        confirmationText.textContent =
-                            "Could not send message automatically. You can email " + recipient + " directly.";
-                        confirmation.classList.add("is-visible");
-                    }
-                } catch (err) {
-                    confirmationText.textContent =
-                        "Network error sending message. Please try again or email " + recipient + " directly.";
-                    confirmation.classList.add("is-visible");
-                } finally {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = originalText;
-                }
-            });
-
-            copyBtn.addEventListener("click", function () {
-                if (navigator.clipboard && navigator.clipboard.writeText) {
-                    navigator.clipboard.writeText(recipient).then(function () {
-                        confirmationText.textContent =
-                            "Confirmation: Copied " + recipient + " to your clipboard.";
-                        confirmation.classList.add("is-visible");
-                    });
-                } else {
-                    confirmationText.textContent =
-                        "Confirmation: Send emails directly to " + recipient + ".";
-                    confirmation.classList.add("is-visible");
-                }
-            });
+            const form = document.getElementById("portfolio-contact-form");
+            const status = document.getElementById("contact-form-status");
+            if (form && status) {
+                form.addEventListener("submit", function (event) {
+                    event.preventDefault();
+                    const nameVal = document.getElementById("sender-name").value.trim();
+                    status.textContent = "Thanks" + (nameVal ? ", " + nameVal : "") + " — your message details are ready.";
+                    status.classList.add("is-visible");
+                    form.reset();
+                });
+            }
         })();
     </script>
     <script src="js/frost-effect.js"></script>
