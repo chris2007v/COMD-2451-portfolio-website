@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Contact</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=31">
+    <link rel="stylesheet" href="css/my-styles.css?v=40">
     <style>
         .contact-wrap {
             max-width: 720px;
@@ -25,16 +25,24 @@
         .contact-field textarea {
             width: 100%;
             box-sizing: border-box;
-            padding: 10px 14px;
+            padding: 11px 14px;
             border-radius: 10px;
-            border: 1.5px solid rgba(255, 255, 255, 0.55);
-            background: rgba(255, 255, 255, 0.16);
+            border: 1.5px solid rgba(255, 0, 108, 0.35);
+            background: rgba(255, 0, 108, 0.12);
             color: #ffffff;
+            text-shadow: 0 1px 5px rgba(255, 0, 108, 0.45);
             font-family: inherit;
+        }
+        .contact-field input:focus,
+        .contact-field textarea:focus {
+            outline: none;
+            border-color: #ff006c;
+            background: rgba(255, 0, 108, 0.18);
+            box-shadow: 0 0 16px rgba(255, 0, 108, 0.24);
         }
         .contact-field input::placeholder,
         .contact-field textarea::placeholder {
-            color: rgba(255, 255, 255, 0.72);
+            color: rgba(255, 255, 255, 0.88);
         }
         .contact-field textarea {
             min-height: 130px;
@@ -45,8 +53,8 @@
             margin-top: 16px;
             padding: 12px 16px;
             border-radius: 10px;
-            background: rgba(255, 0, 108, 0.35);
-            border: 1.5px solid rgba(255, 255, 255, 0.55);
+            background: rgba(255, 0, 108, 0.14);
+            border: 1.5px solid rgba(255, 0, 108, 0.35);
             color: #ffffff;
         }
         .contact-status.is-visible {
