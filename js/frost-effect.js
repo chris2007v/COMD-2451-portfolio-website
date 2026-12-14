@@ -25,53 +25,38 @@
 
         let closeTimer = null;
 
-        function setOpen(isOpen) {
+        function setDropdownState(open) {
             clearTimeout(closeTimer);
-            if (isOpen) {
-                dropdowns.forEach(function (other) {
-                    if (other !== dropdown) {
-                        const otherToggle = other.querySelector(".nav-dropdown-toggle, > a");
-                        const otherMenu = other.querySelector(".nav-dropdown-menu");
-                        other.classList.remove("is-open");
-                        if (otherMenu) otherMenu.classList.remove("is-open");
-                        if (otherToggle) otherToggle.setAttribute("aria-expanded", "false");
-                    }
-                });
-                dropdown.classList.add("is-open");
-                menu.classList.add("is-open");
-                toggle.setAttribute("aria-expanded", "true");
-            } else {
-                dropdown.classList.remove("is-open");
-                menu.classList.remove("is-open");
-                toggle.setAttribute("aria-expanded", "false");
-            }
+            dropdown.classList.toggle("is-open", open);
+            menu.classList.toggle("is-open", open);
+            toggle.setAttribute("aria-expanded", open ? "true" : "false");
         }
 
-        dropdown.addEventListener("mouseenter", function () {
-            setOpen(true);
+        dropdown.addEventListener("pointerenter", function () {
+            setDropdownState(true);
         });
 
-        dropdown.addEventListener("mouseleave", function () {
+        dropdown.addEventListener("pointerleave", function () {
             closeTimer = setTimeout(function () {
-                setOpen(false);
+                setDropdownState(false);
             }, 140);
         });
 
         dropdown.addEventListener("focusin", function () {
-            setOpen(true);
+            setDropdownState(true);
         });
 
         dropdown.addEventListener("focusout", function (event) {
             if (!dropdown.contains(event.relatedTarget)) {
-                setOpen(false);
+                setDropdownState(false);
             }
         });
 
         toggle.addEventListener("click", function (event) {
-            const isTouchOrNarrow = window.matchMedia("(hover: none)").matches || window.innerWidth <= 600;
-            if (isTouchOrNarrow && !dropdown.classList.contains("is-open")) {
+            const isTouchDevice = window.matchMedia("(hover: none)").matches;
+            if (isTouchDevice && !dropdown.classList.contains("is-open")) {
                 event.preventDefault();
-                setOpen(true);
+                setDropdownState(true);
             }
         });
     });
