@@ -192,6 +192,41 @@ button:focus-visible {
     --frost-blur: 24px;
 }
 
+.hero-banner.frosted-glass {
+    --frost-blur: 8px;
+    background:
+        radial-gradient(
+            circle at var(--frost-x) var(--frost-y),
+            rgba(255, 255, 255, 0.36),
+            rgba(255, 255, 255, 0.16) 45%,
+            rgba(255, 0, 108, 0.03) 100%
+        );
+    backdrop-filter: blur(var(--frost-blur)) saturate(120%);
+    -webkit-backdrop-filter: blur(var(--frost-blur)) saturate(120%);
+    box-shadow: 0 8px 24px rgba(20, 17, 19, 0.06);
+}
+
+.focus-band .w3-row-padding {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    margin-left: 0;
+    min-height: 0;
+    overflow: visible;
+    padding: 0;
+}
+
+.focus-band .w3-row-padding > .w3-col {
+    flex: initial;
+    width: auto;
+    max-width: none;
+    transform: none;
+}
+
+.focus-band .w3-row-padding > .w3-col + .w3-col {
+    margin-left: 0;
+}
+
 .site-main > section.w3-row-padding {
     display: flex;
     flex-direction: row;
