@@ -2,7 +2,8 @@ body.site-body,
 body.site-body *:not(.fa) {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: bold;
-    color: #000000;
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(255, 0, 108, 0.75);
 }
 
 .fa {
@@ -10,12 +11,13 @@ body.site-body *:not(.fa) {
     font-weight: normal !important;
     font-style: normal !important;
     color: #ff006c !important;
+    text-shadow: none;
 }
 
 body.site-body {
     background-color: #ffffff;
     background-image: none;
-    color: #000000;
+    color: #ffffff;
     margin: 0;
     line-height: 1.65;
     overflow-x: hidden;
@@ -39,7 +41,8 @@ body.site-body {
     margin: 0 0 12px 0;
     text-transform: none;
     letter-spacing: 0.4px;
-    color: #000000;
+    color: #ffffff;
+    text-shadow: 0 2px 12px rgba(255, 0, 108, 0.85);
 }
 
 .site-nav ul {
@@ -76,7 +79,8 @@ body.site-body .gallery-filter-btn {
         inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
         0 0 18px rgba(255, 0, 108, 0.18),
         0 8px 20px rgba(255, 0, 108, 0.16);
-    color: #000000;
+    color: #ffffff;
+    text-shadow: 0 1px 8px rgba(255, 0, 108, 0.85);
     text-decoration: none;
     cursor: pointer;
     transition: background 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -139,23 +143,25 @@ body.site-body .hero-cta:hover .fa {
         inset 0 1px 1px rgba(255, 255, 255, 0.6),
         0 0 24px rgba(255, 0, 108, 0.12),
         0 12px 32px rgba(255, 0, 108, 0.14);
-    color: #000000;
+    color: #ffffff;
     overflow: hidden;
 }
 
 .hero-banner h2 {
     margin-top: 0;
-    color: #000000;
+    color: #ffffff;
 }
 
 .site-main a:not(.hero-cta) {
     color: #ff006c;
     text-decoration: none;
+    text-shadow: 0 1px 6px rgba(255, 0, 108, 0.35);
 }
 
 .site-main a:not(.hero-cta):hover {
-    color: #000000;
+    color: #ffffff;
     text-decoration: underline;
+    text-shadow: 0 2px 10px rgba(255, 0, 108, 0.85);
 }
 
 a:focus-visible,
@@ -237,14 +243,14 @@ button:focus-visible {
 .gallery-card h3,
 .resume-panel h2,
 .focus-band h3 {
-    color: #000000;
+    color: #ffffff;
     letter-spacing: 0.4px;
     margin-top: 4px;
     font-size: 1.5rem;
 }
 
 .gallery-card p {
-    color: #000000;
+    color: #ffffff;
     font-size: 1.05rem;
 }
 
@@ -256,9 +262,9 @@ button:focus-visible {
     border-top-left-radius: 14px;
     border-top-right-radius: 14px;
     display: block;
-    filter: blur(12px) saturate(1.1);
-    transform: scale(1.04);
-    transition: filter 0.3s ease, transform 0.3s ease;
+    filter: blur(28px) saturate(1.15);
+    transform: scale(1.08);
+    transition: filter 0.35s ease, transform 0.35s ease;
 }
 
 .gallery-trigger:hover .gallery-img,
@@ -271,6 +277,7 @@ button:focus-visible {
 
 .accent-text {
     color: #ff006c;
+    text-shadow: 0 1px 8px rgba(255, 0, 108, 0.35);
 }
 
 .accent-tag {
@@ -284,7 +291,7 @@ button:focus-visible {
 }
 
 .site-footer {
-    color: #000000;
+    color: #ffffff;
 }
 
 #inline-lightbox {
@@ -313,7 +320,7 @@ button:focus-visible {
     border-radius: 14px;
     background: #ffffff;
     border: 1.5px solid rgba(255, 0, 108, 0.35);
-    color: #000000;
+    color: #ffffff;
 }
 
 #inline-lightbox-img {
