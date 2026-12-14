@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=62">
+    <link rel="stylesheet" href="css/my-styles.css?v=66">
     <style>
         .gallery-trigger {
             display: block;
@@ -27,9 +27,9 @@
         <h1>Christian Vazquez</h1>
         <nav class="site-nav" aria-label="Primary navigation">
             <ul>
-                <li class="nav-dropdown">
+                <li class="nav-dropdown" id="gallery-dropdown">
                     <a href="index.html" class="nav-dropdown-toggle" aria-current="page" aria-haspopup="true" aria-expanded="false">Gallery</a>
-                    <div class="nav-dropdown-menu" aria-label="Gallery sections">
+                    <div class="nav-dropdown-menu" id="gallery-dropdown-menu" aria-label="Gallery sections">
                         <a href="#apparel-section">Apparel</a>
                         <a href="#typography-section">Typography</a>
                         <a href="#photography-section">Photography</a>
@@ -42,14 +42,6 @@
     </header>
 
     <main class="w3-content site-main">
-        <section class="w3-container w3-padding-32 w3-margin-top hero-banner">
-            <h2>Apparel, Typography &amp; Visual Identity</h2>
-            <p>Work by Christian Vazquez across garment graphics, posters, and photography.</p>
-            <a href="#apparel-section" class="w3-button hero-cta">Apparel</a>
-            <a href="#typography-section" class="w3-button hero-cta">Typography</a>
-            <a href="#photography-section" class="w3-button hero-cta">Photography</a>
-        </section>
-
         <!-- APPAREL SECTION -->
         <div id="apparel-section" class="w3-container w3-padding-16 hero-banner gallery-section-header">
             <h2>Apparel</h2>
@@ -274,7 +266,7 @@
             });
         })();
     </script>
-    <script src="js/frost-effect.js?v=3"></script>
+    <script src="js/frost-effect.js?v=5"></script>
 
 </body>
 </html>
