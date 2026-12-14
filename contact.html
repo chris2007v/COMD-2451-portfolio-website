@@ -90,10 +90,14 @@
 
     <main class="w3-content site-main">
         <section class="contact-wrap" aria-label="Contact form">
-            <form id="portfolio-contact-form">
+            <form id="portfolio-contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
                 <div class="contact-field">
                     <label for="sender-name">Name</label>
                     <input type="text" id="sender-name" name="name" required placeholder="Your name">
+                </div>
+                <div class="contact-field">
+                    <label for="sender-email">Email</label>
+                    <input type="email" id="sender-email" name="email" required placeholder="you@example.com">
                 </div>
                 <div class="contact-field">
                     <label for="project-type">Project / Topic</label>
@@ -123,5 +127,38 @@
         (function () {
             const form = document.getElementById("portfolio-contact-form");
             const status = document.getElementById("contact-form-status");
-            if (form && status) {
-                form.addEventListener
+
+            if (!form || !status) return;
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+                const submitBtn = form.querySelector('button[type="submit"]');
+                submitBtn.disabled = true;
+                submitBtn.textContent = "Sending...";
+
+                try {
+                    const response = await fetch(form.action, {
+                        method: form.method,
+                        body: new FormData(form),
+                        headers: { "Accept": "application/json" }
+                    });
+
+                    if (response.ok) {
+                        status.textContent = "Thanks for reaching out! Your message has been sent.";
+                        status.classList.add("is-visible");
+                        form.reset();
+                    } else {
+                        throw new Error("Submission failed");
+                    }
+                } catch (err) {
+                    status.textContent = "Something went wrong. Please try again or reach out via Instagram.";
+                    status.classList.add("is-visible");
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = "Send Email";
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
