@@ -2,7 +2,7 @@ body.site-body,
 body.site-body *:not(.fa) {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: bold;
-    color: #141113;
+    color: #ffffff;
 }
 
 .fa {
@@ -15,7 +15,7 @@ body.site-body *:not(.fa) {
 body.site-body {
     background-color: #ffffff;
     background-image: none;
-    color: #141113;
+    color: #ffffff;
     margin: 0;
     line-height: 1.65;
     overflow-x: hidden;
@@ -25,12 +25,12 @@ body.site-body {
     position: relative;
     z-index: 300;
     overflow: visible !important;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 0, 108, 0.72);
     backdrop-filter: blur(20px) saturate(165%);
     -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: 1px solid rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.45);
     border-bottom: none;
-    box-shadow: 0 8px 24px rgba(255, 0, 108, 0.14);
+    box-shadow: 0 10px 28px rgba(255, 0, 108, 0.35);
     padding: 24px 32px;
 }
 
@@ -38,7 +38,7 @@ body.site-body {
     margin: 0 0 12px 0;
     text-transform: none;
     letter-spacing: 0.5px;
-    color: #141113;
+    color: #ffffff;
 }
 
 .nav-toggle {
@@ -83,12 +83,12 @@ body.site-body {
     min-width: 190px;
     padding: 8px;
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.88);
+    background: rgba(255, 0, 108, 0.82);
     backdrop-filter: blur(24px) saturate(170%);
     -webkit-backdrop-filter: blur(24px) saturate(170%);
-    border: 1.5px solid rgba(255, 255, 255, 0.92);
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
-    box-shadow: 0 14px 30px rgba(255, 0, 108, 0.18);
+    box-shadow: 0 14px 30px rgba(255, 0, 108, 0.35);
     flex-direction: column;
     gap: 6px;
     z-index: 9999;
@@ -116,12 +116,12 @@ body.site-body {
     background: #ff006c !important;
     backdrop-filter: blur(20px) saturate(165%);
     -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: 1.5px solid rgba(255, 0, 108, 0.9);
+    border: 1.5px solid rgba(255, 255, 255, 0.45);
     border-bottom: none;
     border-radius: 10px;
     box-shadow:
         inset 0 1px 1px rgba(255, 255, 255, 0.45),
-        0 8px 22px rgba(255, 0, 108, 0.24);
+        0 8px 22px rgba(255, 0, 108, 0.36);
     color: #ffffff !important;
     text-decoration: none;
     cursor: pointer;
@@ -140,7 +140,7 @@ body.site-body {
 .site-nav li.dropdown:hover .dropbtn,
 .nav-toggle:hover {
     background: #ffffff !important;
-    border-color: rgba(255, 0, 108, 0.45) !important;
+    border-color: #ff006c !important;
     color: #ff006c !important;
     text-decoration: none;
     transform: translateY(-2px);
@@ -199,19 +199,19 @@ body.site-body {
     background:
         radial-gradient(
             circle at var(--frost-x) var(--frost-y),
-            rgba(255, 255, 255, 0.92),
-            rgba(255, 255, 255, 0.68) 50%,
-            rgba(255, 255, 255, 0.52) 100%
+            rgba(255, 120, 175, 0.88),
+            rgba(255, 0, 108, 0.72) 52%,
+            rgba(255, 0, 108, 0.62) 100%
         ) !important;
     backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
     -webkit-backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
-    border: 1.5px solid rgba(255, 0, 108, 0.16);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
     border-bottom: none;
     border-radius: 12px;
     box-shadow:
-        inset 0 1px 2px rgba(255, 255, 255, 0.95),
-        0 12px 32px rgba(255, 0, 108, 0.14);
-    color: #141113;
+        inset 0 1px 2px rgba(255, 255, 255, 0.65),
+        0 14px 34px rgba(255, 0, 108, 0.34);
+    color: #ffffff;
     overflow: hidden;
     transition: backdrop-filter 0.25s ease, -webkit-backdrop-filter 0.25s ease;
 }
@@ -226,18 +226,17 @@ body.site-body {
 }
 
 .site-main a:not(.hero-cta) {
-    color: #ff006c;
+    color: #ffffff;
     text-decoration: none;
 }
 
 .site-main a:not(.hero-cta):hover {
-    color: #141113;
     text-decoration: underline;
 }
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid #ff006c;
+    outline: 3px solid #ffffff;
     outline-offset: 3px;
 }
 
@@ -249,12 +248,12 @@ button:focus-visible {
     margin-top: 10px;
     padding: 10px 14px;
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 0, 108, 0.74);
     backdrop-filter: blur(20px) saturate(160%);
     -webkit-backdrop-filter: blur(20px) saturate(160%);
-    border: 1.5px solid rgba(255, 0, 108, 0.16);
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
-    box-shadow: 0 8px 22px rgba(255, 0, 108, 0.12);
+    box-shadow: 0 10px 24px rgba(255, 0, 108, 0.30);
 }
 
 .focus-band .w3-row-padding {
@@ -336,7 +335,7 @@ button:focus-visible {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     flex: 0 0 auto;
-    background-color: #ffffff;
+    background-color: rgba(255, 0, 108, 0.25);
 }
 
 .gallery-card > .w3-container {
@@ -350,7 +349,7 @@ button:focus-visible {
 .gallery-card h3,
 .resume-panel h2,
 .focus-band h3 {
-    color: #141113;
+    color: #ffffff;
     letter-spacing: 0.5px;
     margin-top: 4px;
     font-size: 1.5rem;
@@ -360,7 +359,7 @@ button:focus-visible {
 .focus-band p,
 .hero-banner h2,
 .hero-banner p {
-    color: #141113;
+    color: #ffffff;
     font-size: 1.05rem;
 }
 
@@ -393,7 +392,7 @@ button:focus-visible {
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background: rgba(255, 255, 255, 0.72);
+    background: rgba(255, 0, 108, 0.22);
     backdrop-filter: blur(22px) saturate(165%) brightness(1.05);
     -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.05);
 }
@@ -412,12 +411,12 @@ button:focus-visible {
     overflow-y: auto;
     padding: 22px 28px 28px;
     border-radius: 18px;
-    background: rgba(255, 255, 255, 0.92);
+    background: rgba(255, 0, 108, 0.85);
     backdrop-filter: blur(26px) saturate(170%);
     -webkit-backdrop-filter: blur(26px) saturate(170%);
-    border: 1.5px solid rgba(255, 0, 108, 0.18);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
     border-bottom: none;
-    box-shadow: 0 20px 55px rgba(255, 0, 108, 0.18);
+    box-shadow: 0 20px 55px rgba(255, 0, 108, 0.36);
     box-sizing: border-box;
     text-align: center;
 }
@@ -429,12 +428,12 @@ button:focus-visible {
     float: right;
     padding: 8px 16px;
     border-radius: 12px;
-    border: 1.5px solid rgba(255, 0, 108, 0.9);
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
     background: #ff006c;
     backdrop-filter: blur(18px) saturate(160%);
     -webkit-backdrop-filter: blur(18px) saturate(160%);
-    box-shadow: 0 8px 20px rgba(255, 0, 108, 0.22);
+    box-shadow: 0 8px 20px rgba(255, 0, 108, 0.32);
     color: #ffffff;
     font-weight: bold;
     font-size: 1rem;
@@ -458,7 +457,7 @@ button:focus-visible {
     margin: 12px auto 18px;
     border-radius: 12px;
     object-fit: contain;
-    box-shadow: 0 14px 36px rgba(255, 0, 108, 0.14);
+    box-shadow: 0 14px 36px rgba(255, 0, 108, 0.28);
 }
 
 .lightbox-caption,
@@ -467,13 +466,13 @@ button:focus-visible {
 #inline-lightbox-title,
 #inline-lightbox-desc {
     text-align: center;
-    color: #141113;
+    color: #ffffff;
 }
 
 .lightbox-caption h3,
 #inline-lightbox-title {
     margin: 0 0 6px;
-    color: #141113;
+    color: #ffffff;
     font-size: 1.5rem;
 }
 
@@ -481,12 +480,12 @@ button:focus-visible {
 #inline-lightbox-desc {
     margin: 0 auto;
     max-width: 70ch;
-    color: #141113;
+    color: #ffffff;
     font-size: 1.05rem;
 }
 
 .accent-text {
-    color: #141113;
+    color: #ffffff;
 }
 
 .accent-tag {
@@ -495,13 +494,22 @@ button:focus-visible {
 }
 
 .divider-line {
-    border-color: rgba(255, 0, 108, 0.16);
+    border-color: rgba(255, 255, 255, 0.35);
 }
 
 .site-footer {
     background-color: #ffffff;
     border: none;
     border-top: none;
-    color: #141113;
+    color: #ffffff;
     font-size: 0.95rem;
+}
+
+#selected-work h2,
+#selected-work p {
+    color: #ff006c;
+}
+
+.site-footer p {
+    color: #ff006c;
 }
