@@ -65,30 +65,38 @@ body.site-body {
 .gallery-filter-btn {
     display: inline-block;
     padding: 8px 16px;
-    background-color: #ff006c;
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1.5px solid rgba(255, 150, 195, 0.55);
+    background: linear-gradient(
+        135deg,
+        rgba(255, 135, 185, 0.34),
+        rgba(255, 0, 108, 0.36)
+    );
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border: 1.5px solid rgba(255, 175, 210, 0.55);
     border-radius: 10px;
     box-shadow:
-        0 0 18px rgba(255, 0, 108, 0.28),
-        0 6px 18px rgba(255, 0, 108, 0.34);
+        inset 0 1px 1px rgba(255, 255, 255, 0.35),
+        0 0 20px rgba(255, 0, 108, 0.24),
+        0 8px 20px rgba(255, 0, 108, 0.28);
     color: #ffffff;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    transition: background 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .site-nav a:hover,
+.site-nav a[aria-current="page"],
 .site-main a.hero-cta:hover,
 .hero-cta:hover,
 .gallery-filter-btn:hover,
 .gallery-filter-btn.is-active {
+    background: rgba(255, 255, 255, 0.92);
     background-color: #ffffff;
     color: #ff006c;
-    border-color: #ff006c;
+    border-color: rgba(255, 255, 255, 0.95);
     box-shadow:
-        0 0 22px rgba(255, 0, 108, 0.32),
+        inset 0 1px 1px rgba(255, 255, 255, 0.7),
+        0 0 24px rgba(255, 0, 108, 0.32),
         0 8px 22px rgba(255, 0, 108, 0.24);
     text-decoration: none;
     transform: translateY(-2px);
@@ -246,3 +254,58 @@ button:focus-visible {
     border-top-left-radius: 14px;
     border-top-right-radius: 14px;
     display: block;
+}
+
+.accent-text {
+    color: #ff85b8;
+}
+
+.accent-tag {
+    background-color: #ff006c;
+    color: #ffffff;
+}
+
+.divider-line {
+    border: 0;
+    border-top: 1px solid rgba(255, 140, 190, 0.28);
+}
+
+.site-footer {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#inline-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    background: rgba(18, 5, 11, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+#inline-lightbox.is-open {
+    display: flex;
+}
+
+#inline-lightbox-box {
+    max-width: 780px;
+    width: 100%;
+    max-height: 90vh;
+    overflow: auto;
+    padding: 20px;
+    border-radius: 14px;
+    background: rgba(38, 11, 24, 0.92);
+    border: 1.5px solid rgba(255, 140, 190, 0.4);
+}
+
+#inline-lightbox-img {
+    display: block;
+    max-width: 100%;
+    max-height: 65vh;
+    margin: 14px auto;
+    border-radius: 10px;
+}
