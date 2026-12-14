@@ -6,7 +6,7 @@
     <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=59">
+    <link rel="stylesheet" href="css/my-styles.css?v=60">
     <style>
         .contact-wrap {
             max-width: 720px;
@@ -68,7 +68,29 @@
         <h1>Christian Vazquez</h1>
         <nav class="site-nav" aria-label="Primary navigation">
             <ul>
-                <li><a href="index.html">Gallery</a></li>
+                <li class="nav-dropdown">
+                    <a href="index.html" aria-haspopup="true" aria-expanded="false">Gallery</a>
+                    <div class="nav-dropdown-menu" aria-label="Gallery categories">
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Apparel</span>
+                            <a href="index.html#cd07">cd07</a>
+                            <a href="index.html#love">love</a>
+                            <a href="index.html#deadlypeace">deadlypeace</a>
+                        </div>
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Typography</span>
+                            <a href="index.html#red">red</a>
+                            <a href="index.html#murakami">murakami</a>
+                            <a href="index.html#spookfest">spookfest</a>
+                        </div>
+                        <div class="nav-dropdown-group">
+                            <span class="nav-dropdown-heading">Photography</span>
+                            <a href="index.html#neonlight">neonlight</a>
+                            <a href="index.html#studioportrait">studioportrait</a>
+                            <a href="index.html#hoodedportrait">hoodedportrait</a>
+                        </div>
+                    </div>
+                </li>
                 <li><a href="resume.html">Resume</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
