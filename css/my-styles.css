@@ -2,7 +2,7 @@ body.site-body,
 body.site-body *:not(.fa) {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: bold;
-    color: #ffffff;
+    color: #1e161b;
 }
 
 .fa {
@@ -13,9 +13,12 @@ body.site-body *:not(.fa) {
 }
 
 body.site-body {
-    background-color: #ffffff;
-    background-image: none;
-    color: #ffffff;
+    background-color: #fff6fa;
+    background-image:
+        radial-gradient(circle at 12% 12%, rgba(255, 0, 108, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 20%, rgba(255, 115, 175, 0.20), transparent 45%),
+        radial-gradient(circle at 50% 85%, rgba(255, 0, 108, 0.10), transparent 50%);
+    color: #1e161b;
     margin: 0;
     line-height: 1.65;
     overflow-x: hidden;
@@ -24,23 +27,20 @@ body.site-body {
 .site-header {
     position: relative;
     z-index: 300;
-    background: rgba(255, 255, 255, 0.90);
-    backdrop-filter: blur(16px) saturate(160%);
-    -webkit-backdrop-filter: blur(16px) saturate(160%);
-    border: 1.5px solid rgba(255, 0, 108, 0.28);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(255, 224, 238, 0.80));
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(255, 0, 108, 0.18);
     border-bottom: none;
-    box-shadow:
-        0 0 24px rgba(255, 0, 108, 0.16),
-        0 10px 28px rgba(255, 0, 108, 0.24);
-    text-shadow: 0 1px 6px rgba(255, 0, 108, 0.55);
+    box-shadow: 0 8px 28px rgba(255, 0, 108, 0.12);
     padding: 24px 32px;
 }
 
 .site-header h1 {
     margin: 0 0 12px 0;
     text-transform: none;
-    letter-spacing: 0.5px;
-    color: #ffffff;
+    letter-spacing: 0.4px;
+    color: #1e161b;
 }
 
 .site-nav ul {
@@ -67,15 +67,12 @@ body.site-body {
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border: 1.5px solid #ff006c;
-    border-radius: 8px;
-    box-shadow:
-        0 0 16px rgba(255, 0, 108, 0.22),
-        0 6px 18px rgba(255, 0, 108, 0.30);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(255, 0, 108, 0.22);
     color: #ffffff;
-    text-shadow: none;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .site-nav a:hover,
@@ -85,7 +82,8 @@ body.site-body {
 .gallery-filter-btn.is-active {
     background-color: #ffffff;
     color: #ff006c;
-    border-color: #ff006c;
+    border-color: rgba(255, 0, 108, 0.45);
+    box-shadow: 0 8px 22px rgba(255, 0, 108, 0.16);
     text-decoration: none;
     transform: translateY(-2px);
 }
@@ -112,35 +110,34 @@ body.site-body {
     background:
         radial-gradient(
             circle at var(--frost-x) var(--frost-y),
-            rgba(255, 255, 255, 0.96),
-            rgba(255, 255, 255, 0.86) 55%,
-            rgba(255, 0, 108, 0.14) 100%
+            rgba(255, 255, 255, 0.92),
+            rgba(255, 232, 242, 0.78) 58%,
+            rgba(255, 182, 214, 0.56) 100%
         );
-    backdrop-filter: blur(16px) saturate(160%);
-    -webkit-backdrop-filter: blur(16px) saturate(160%);
-    border: 1.5px solid rgba(255, 0, 108, 0.28);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgba(255, 0, 108, 0.16);
     border-bottom: none;
-    border-radius: 10px;
+    border-radius: 14px;
     box-shadow:
-        inset 0 0 16px rgba(255, 0, 108, 0.12),
-        0 0 26px rgba(255, 0, 108, 0.18),
-        0 12px 30px rgba(255, 0, 108, 0.26);
-    color: #ffffff;
-    text-shadow: 0 1px 6px rgba(255, 0, 108, 0.55);
+        inset 0 1px 1px rgba(255, 255, 255, 0.9),
+        0 10px 30px rgba(255, 0, 108, 0.12);
+    color: #1e161b;
     overflow: hidden;
 }
 
 .hero-banner h2 {
     margin-top: 0;
-    color: #ffffff;
+    color: #1e161b;
 }
 
 .site-main a:not(.hero-cta) {
-    color: #ffffff;
+    color: #d4005a;
     text-decoration: none;
 }
 
 .site-main a:not(.hero-cta):hover {
+    color: #1e161b;
     text-decoration: underline;
 }
 
@@ -218,19 +215,20 @@ button:focus-visible {
     flex-direction: column;
     justify-content: flex-start;
     padding: 16px 22px 24px;
-    background: rgba(255, 255, 255, 0.90);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(255, 232, 242, 0.78));
 }
 
 .gallery-card h3,
 .resume-panel h2,
 .focus-band h3 {
-    color: #ffffff;
-    letter-spacing: 0.5px;
+    color: #c80054;
+    letter-spacing: 0.4px;
     margin-top: 4px;
     font-size: 1.5rem;
 }
 
 .gallery-card p {
+    color: #2c2128;
     font-size: 1.05rem;
 }
 
@@ -239,51 +237,56 @@ button:focus-visible {
     height: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
     display: block;
-    filter: blur(12px);
-    transform: scale(1.08);
-    transition: filter 0.25s ease, transform 0.25s ease;
+    filter: none;
+    transform: scale(1);
+    transition: transform 0.25s ease;
 }
 
 .gallery-card:hover .gallery-img,
 .gallery-card a:focus-visible .gallery-img,
 .gallery-card .gallery-trigger:focus-visible .gallery-img {
-    filter: blur(0);
-    transform: scale(1.04);
+    filter: none;
+    transform: scale(1.03);
 }
 
 .resume-name-overlay {
-    background: rgba(255, 0, 108, 0.72);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-radius: 0 8px 0 0;
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 0, 108, 0.18);
+    border-right: 1px solid rgba(255, 0, 108, 0.18);
+    border-radius: 0 12px 0 0;
+}
+
+.resume-name-overlay h2 {
+    color: #1e161b;
+    margin: 0;
 }
 
 .skill-track {
-    background-color: rgba(255, 0, 108, 0.16);
+    background-color: rgba(255, 0, 108, 0.12);
     overflow: hidden;
 }
 
 .skill-fill {
     background-color: #ff006c;
     color: #ffffff;
-    text-shadow: none;
 }
 
 .accent-text {
-    color: #ffffff;
+    color: #c80054;
 }
 
 .accent-tag {
     background-color: #ff006c;
     color: #ffffff;
-    text-shadow: none;
 }
 
 .divider-line {
-    border-color: rgba(255, 0, 108, 0.25);
+    border-color: rgba(255, 0, 108, 0.16);
 }
 
 #inline-lightbox {
@@ -294,7 +297,7 @@ button:focus-visible {
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background: rgba(255, 0, 108, 0.18);
+    background: rgba(255, 224, 238, 0.55);
     backdrop-filter: blur(18px) saturate(160%);
     -webkit-backdrop-filter: blur(18px) saturate(160%);
 }
@@ -310,27 +313,23 @@ button:focus-visible {
     max-height: 92vh;
     overflow-y: auto;
     padding: 22px 26px 26px;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.94);
+    border-radius: 16px;
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(255, 228, 240, 0.90));
     backdrop-filter: blur(22px) saturate(165%);
     -webkit-backdrop-filter: blur(22px) saturate(165%);
-    border: 1.5px solid rgba(255, 0, 108, 0.30);
+    border: 1px solid rgba(255, 0, 108, 0.22);
     border-bottom: none;
-    box-shadow:
-        0 0 32px rgba(255, 0, 108, 0.22),
-        0 20px 50px rgba(255, 0, 108, 0.30);
-    text-shadow: 0 1px 6px rgba(255, 0, 108, 0.55);
+    box-shadow: 0 20px 50px rgba(255, 0, 108, 0.18);
     text-align: center;
 }
 
 #inline-lightbox-close {
     float: right;
     padding: 8px 16px;
-    border-radius: 8px;
+    border-radius: 10px;
     border: 1.5px solid #ff006c;
     background-color: #ff006c;
     color: #ffffff;
-    text-shadow: none;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -347,19 +346,16 @@ button:focus-visible {
     margin: 12px auto 16px;
     border-radius: 10px;
     object-fit: contain;
-    box-shadow: 0 12px 30px rgba(255, 0, 108, 0.24);
+    box-shadow: 0 12px 30px rgba(255, 0, 108, 0.16);
 }
 
 .site-footer {
-    background-color: rgba(255, 255, 255, 0.90);
+    background-color: rgba(255, 255, 255, 0.86);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border: none;
     border-top: none;
-    box-shadow:
-        0 0 24px rgba(255, 0, 108, 0.14),
-        0 -8px 24px rgba(255, 0, 108, 0.20);
-    text-shadow: 0 1px 6px rgba(255, 0, 108, 0.55);
-    color: #ffffff;
+    box-shadow: 0 -8px 24px rgba(255, 0, 108, 0.10);
+    color: #3a2d35;
     font-size: 0.95rem;
 }
