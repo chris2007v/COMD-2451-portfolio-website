@@ -6,7 +6,7 @@
     <title>Christian Vazquez | Graphic Design Portfolio</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/my-styles.css?v=25">
+    <link rel="stylesheet" href="css/my-styles.css?v=26">
     <style>
         body.site-body {
             background-color: #ffffff;
@@ -22,7 +22,7 @@
             background: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
-            border-bottom: 2px solid #ff006c;
+            border-bottom: 3px solid #ff006c;
         }
         .nav-toggle {
             display: none;
@@ -55,7 +55,7 @@
             backdrop-filter: blur(22px) saturate(165%);
             -webkit-backdrop-filter: blur(22px) saturate(165%);
             border: 1.5px solid rgba(255, 255, 255, 0.85);
-            border-left: 4px solid #ff006c;
+            border-bottom: 4px solid #ff006c;
             box-shadow: 0 14px 32px rgba(20, 17, 19, 0.18);
             flex-direction: column;
             gap: 6px;
@@ -73,7 +73,7 @@
             padding: 8px 16px;
             border-radius: 10px;
             border: 1.5px solid rgba(255, 255, 255, 0.8);
-            border-left: 3px solid #ff006c;
+            border-bottom: 3px solid #ff006c;
             background: linear-gradient(145deg, rgba(255, 0, 108, 0.78), rgba(255, 0, 108, 0.52));
             backdrop-filter: blur(18px) saturate(160%);
             -webkit-backdrop-filter: blur(18px) saturate(160%);
@@ -110,7 +110,7 @@
                 margin-bottom: 10px;
                 border-radius: 10px;
                 border: 1.5px solid rgba(255, 255, 255, 0.8);
-                border-left: 3px solid #ff006c;
+                border-bottom: 3px solid #ff006c;
                 background: linear-gradient(145deg, rgba(255, 0, 108, 0.78), rgba(255, 0, 108, 0.52));
                 color: #ffffff;
                 cursor: pointer;
@@ -147,322 +147,14 @@
             backdrop-filter: blur(16px) saturate(150%);
             -webkit-backdrop-filter: blur(16px) saturate(150%);
             border: 1.5px solid rgba(255, 0, 108, 0.35);
+            border-bottom: 3px solid #ff006c;
         }
         .contact-confirmation-box {
             display: none;
             margin-top: 14px;
             padding: 12px 16px;
             border-radius: 8px;
-            border: 1.5px solid #ff006c;
+            border: 1.5px solid rgba(255, 0, 108, 0.35);
+            border-bottom: 3px solid #ff006c;
             background-color: rgba(255, 255, 255, 0.94);
-            color: #141113;
-        }
-        .contact-confirmation-box.is-visible {
-            display: block;
-        }
-        .gallery-trigger {
-            display: block;
-            width: 100%;
-            aspect-ratio: 1 / 1;
-            padding: 0;
-            margin: 0;
-            border: 0;
-            background: transparent;
-            cursor: pointer;
-            overflow: hidden;
-        }
-        #inline-lightbox {
-            position: fixed;
-            inset: 0;
-            z-index: 99999;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            background:
-                radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.42), rgba(255, 0, 108, 0.14) 55%, rgba(20, 17, 19, 0.35) 100%);
-            backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
-            -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.06);
-        }
-        #inline-lightbox.is-open {
-            display: flex;
-        }
-        #inline-lightbox-box {
-            position: relative;
-            width: 94vw;
-            max-width: 1180px;
-            max-height: 94vh;
-            overflow: auto;
-            padding: 22px 28px 28px;
-            border-radius: 18px;
-            background:
-                linear-gradient(145deg, rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.50));
-            backdrop-filter: blur(26px) saturate(170%);
-            -webkit-backdrop-filter: blur(26px) saturate(170%);
-            border: 1.5px solid rgba(255, 255, 255, 0.85);
-            border-left: 4px solid #ff006c;
-            box-shadow:
-                inset 0 1px 2px rgba(255, 255, 255, 0.95),
-                0 20px 55px rgba(20, 17, 19, 0.18);
-            box-sizing: border-box;
-            text-align: center;
-        }
-        #inline-lightbox-close {
-            position: sticky;
-            top: 0;
-            float: right;
-            padding: 8px 16px;
-            border-radius: 12px;
-            border: 1.5px solid rgba(255, 255, 255, 0.8);
-            border-left: 3px solid #ff006c;
-            background: linear-gradient(145deg, rgba(255, 0, 108, 0.82), rgba(255, 0, 108, 0.56));
-            backdrop-filter: blur(18px) saturate(160%);
-            -webkit-backdrop-filter: blur(18px) saturate(160%);
-            box-shadow:
-                inset 0 1px 1px rgba(255, 255, 255, 0.75),
-                0 8px 20px rgba(255, 0, 108, 0.22);
-            color: #ffffff;
-            font-weight: bold;
-            cursor: pointer;
-            transition: background-color 0.2s ease, transform 0.2s ease;
-        }
-        #inline-lightbox-close:hover {
-            background: #ff006c;
-            color: #ffffff;
-            transform: translateY(-1px);
-        }
-        #inline-lightbox-img {
-            display: block;
-            width: auto;
-            max-width: 100%;
-            max-height: 76vh;
-            margin: 12px auto 18px;
-            border-radius: 12px;
-            object-fit: contain;
-            box-shadow: 0 14px 36px rgba(20, 17, 19, 0.16);
-        }
-        #inline-lightbox-title {
-            margin: 0 0 6px;
-            color: #ff006c;
-            font-size: 1.5rem;
-            text-align: center;
-        }
-        #inline-lightbox-desc {
-            margin: 0 auto;
-            max-width: 70ch;
-            color: #141113;
-            font-size: 1.05rem;
-            text-align: center;
-        }
-    </style>
-</head>
-<body class="site-body">
-
-    <header class="w3-container site-header">
-        <h1>Christian Vazquez</h1>
-        <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav-list" aria-label="Toggle navigation menu">
-            <i class="fa fa-bars" aria-hidden="true"></i> Menu
-        </button>
-        <nav class="site-nav" aria-label="Primary navigation">
-            <ul id="primary-nav-list">
-                <li class="dropdown">
-                    <a href="index.html" class="dropbtn" aria-current="page">Gallery</a>
-                    <div class="dropdown-content">
-                        <a href="#selected-work" data-filter="typography">Typography</a>
-                        <a href="#selected-work" data-filter="apparel">Apparel</a>
-                        <a href="#selected-work" data-filter="photography">Photography</a>
-                    </div>
-                </li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main class="w3-content site-main">
-        <section class="w3-container w3-padding-32 w3-margin-top hero-banner">
-            <h2>Apparel, Typography &amp; Visual Identity</h2>
-            <p>Work by Christian Vazquez across garment graphics, posters, and photography.</p>
-            <a href="resume.html" class="w3-button hero-cta">View Resume</a>
-            <a href="mailto:cdravenv@gmail.com?subject=Portfolio%20Inquiry" id="quick-contact-btn" class="w3-button hero-cta">Email cdravenv@gmail.com</a>
-            <button type="button" id="copy-address-btn" class="w3-button hero-cta">Copy Email</button>
-
-            <div id="email-status" class="contact-confirmation-box" role="status" aria-live="polite">
-                <span id="email-status-msg"></span>
-                <a href="contact.html">Open full contact form</a>
-            </div>
-        </section>
-
-        <div id="selected-work" class="w3-container w3-padding-16">
-            <h2>Selected Work</h2>
-            <p>Click any piece to view it larger on this page.</p>
-            <div class="gallery-subbar" role="toolbar" aria-label="Filter gallery by category">
-                <button type="button" class="gallery-filter-btn is-active" data-filter="all">All</button>
-                <button type="button" class="gallery-filter-btn" data-filter="typography">Typography</button>
-                <button type="button" class="gallery-filter-btn" data-filter="apparel">Apparel</button>
-                <button type="button" class="gallery-filter-btn" data-filter="photography">Photography</button>
-            </div>
-        </div>
-
-        <section class="w3-row-padding" id="gallery-strip">
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/cd07.jpg" aria-label="View CD07 larger">
-                        <img src="assets/cd07-300dpi.jpg" alt="CD07 graphic" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>CD07</h3>
-                        <p>Apparel graphic design.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/deadly-peace.jpg" aria-label="View Deadly Peace larger">
-                        <img src="assets/deadly-peace-300dpi.jpg" alt="Deadly Peace graphic" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Deadly Peace</h3>
-                        <p>Graphic design.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="apparel">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/love.jpg" aria-label="View Love larger">
-                        <img src="assets/love-300dpi.jpg" alt="Love graphic" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Love</h3>
-                        <p>Graphic design.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/hooded-portrait.jpg" aria-label="View Hooded Portrait larger">
-                        <img src="assets/hooded-portrait-300dpi.jpg" alt="Hooded portrait" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Hooded Portrait</h3>
-                        <p>Photography and digital editing.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/neon-light-portrait.jpg" aria-label="View Neon Light Portrait larger">
-                        <img src="assets/neon-light-portrait-300dpi.jpg" alt="Neon light portrait" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Neon Light Portrait</h3>
-                        <p>Photography and digital editing.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="photography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/studio-portrait.jpg" aria-label="View Studio Portrait larger">
-                        <img src="assets/studio-portrait-300dpi.jpg" alt="Studio portrait" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Studio Portrait</h3>
-                        <p>Photography and digital editing.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/takashi-murakami-poster.jpg" aria-label="View Takashi Murakami Poster larger">
-                        <img src="assets/takashi-murakami-poster-300dpi.jpg" alt="Takashi Murakami poster" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Takashi Murakami Poster</h3>
-                        <p>Exhibition poster design.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/spookfest-poster.jpg" aria-label="View Spookfest Poster larger">
-                        <img src="assets/spookfest-poster-300dpi.jpg" alt="Spookfest poster" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>Spookfest Poster</h3>
-                        <p>Poster design.</p>
-                    </div>
-                </div>
-            </article>
-
-            <article class="w3-col s12 m4 l4 w3-margin-bottom" data-category="typography">
-                <div class="w3-card gallery-card">
-                    <button type="button" class="gallery-trigger" data-full-src="assets/red-across-the-globe.jpg" aria-label="View RED Across the Globe larger">
-                        <img src="assets/red-across-the-globe-300dpi.jpg" alt="RED Across the Globe poster" class="gallery-img">
-                    </button>
-                    <div class="w3-container">
-                        <h3>RED Across the Globe</h3>
-                        <p>Typography and poster design.</p>
-                    </div>
-                </div>
-            </article>
-        </section>
-
-        <section class="w3-container w3-padding-32 w3-margin-top focus-band">
-            <div class="w3-row-padding">
-                <div class="w3-col s12 m6">
-                    <h3>Creative Direction</h3>
-                    <p>Focused on visual identity, apparel graphics, and campaign visuals for streetwear, fashion, and music.</p>
-                </div>
-                <div class="w3-col s12 m6">
-                    <h3>Process and Tools</h3>
-                    <p>Built across Photoshop, Illustrator, InDesign, Blender, and home screen printing.</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="w3-container w3-center w3-padding-24 site-footer">
-        <p>&copy; 2026 Christian Vazquez</p>
-    </footer>
-
-    <div id="inline-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
-        <div id="inline-lightbox-box">
-            <button type="button" id="inline-lightbox-close" aria-label="Close preview">&times; Close</button>
-            <img id="inline-lightbox-img" src="" alt="">
-            <h3 id="inline-lightbox-title"></h3>
-            <p id="inline-lightbox-desc"></p>
-        </div>
-    </div>
-
-    <script>
-        (function () {
-            const emailAddr = "cdravenv@gmail.com";
-            const quickEmailBtn = document.getElementById("quick-contact-btn");
-            const copyEmailBtn = document.getElementById("copy-address-btn");
-            const statusBox = document.getElementById("email-status");
-            const statusMsg = document.getElementById("email-status-msg");
-
-            if (quickEmailBtn) {
-                quickEmailBtn.addEventListener("click", function () {
-                    statusMsg.textContent = "Confirmation: Opening an email draft to " + emailAddr + ". ";
-                    statusBox.classList.add("is-visible");
-                });
-            }
-
-            if (copyEmailBtn) {
-                copyEmailBtn.addEventListener("click", function () {
-                    if (navigator.clipboard && navigator.clipboard.writeText) {
-                        navigator.clipboard.writeText(emailAddr).then(function () {
-                            statusMsg.textContent = "Confirmation: Copied " + emailAddr + " to your clipboard. ";
-                            statusBox.classList.add("is-visible");
-                        });
-                    } else {
-                        statusMsg.textContent = "Confirmation: Direct email is " + emailAddr + ". ";
-                        statusBox.classList.
+            color: #1
