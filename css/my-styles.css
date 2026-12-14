@@ -2,23 +2,20 @@ body.site-body,
 body.site-body *:not(.fa) {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: bold;
-    color: #ffffff;
+    color: #000000;
 }
 
 .fa {
     font-family: "FontAwesome", FontAwesome !important;
     font-weight: normal !important;
     font-style: normal !important;
-    color: inherit;
+    color: #ff006c !important;
 }
 
 body.site-body {
-    background-color: #1d0a13;
-    background-image:
-        radial-gradient(circle at 15% 15%, rgba(255, 0, 108, 0.22), transparent 42%),
-        radial-gradient(circle at 85% 25%, rgba(255, 105, 170, 0.16), transparent 45%),
-        radial-gradient(circle at 50% 85%, rgba(255, 0, 108, 0.14), transparent 50%);
-    color: #ffffff;
+    background-color: #ffffff;
+    background-image: none;
+    color: #000000;
     margin: 0;
     line-height: 1.65;
     overflow-x: hidden;
@@ -27,14 +24,14 @@ body.site-body {
 .site-header {
     position: relative;
     z-index: 300;
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 0, 108, 0.22));
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(255, 0, 108, 0.14));
     backdrop-filter: blur(18px) saturate(165%);
     -webkit-backdrop-filter: blur(18px) saturate(165%);
-    border: 1.5px solid rgba(255, 140, 190, 0.35);
+    border: 1.5px solid rgba(255, 0, 108, 0.25);
     border-bottom: none;
     box-shadow:
-        0 0 26px rgba(255, 0, 108, 0.22),
-        0 10px 28px rgba(255, 0, 108, 0.28);
+        0 0 26px rgba(255, 0, 108, 0.14),
+        0 10px 28px rgba(255, 0, 108, 0.14);
     padding: 24px 32px;
 }
 
@@ -42,7 +39,7 @@ body.site-body {
     margin: 0 0 12px 0;
     text-transform: none;
     letter-spacing: 0.4px;
-    color: #ffffff;
+    color: #000000;
 }
 
 .site-nav ul {
@@ -67,21 +64,19 @@ body.site-body .gallery-filter-btn {
     padding: 8px 16px;
     background: linear-gradient(
         145deg,
-        rgba(255, 185, 215, 0.24) 0%,
-        rgba(255, 65, 145, 0.20) 55%,
-        rgba(255, 0, 108, 0.14) 100%
+        rgba(255, 185, 215, 0.36) 0%,
+        rgba(255, 65, 145, 0.28) 55%,
+        rgba(255, 0, 108, 0.22) 100%
     );
     backdrop-filter: blur(28px) saturate(190%);
     -webkit-backdrop-filter: blur(28px) saturate(190%);
-    border: 1.5px solid rgba(255, 190, 220, 0.48);
+    border: 1.5px solid rgba(255, 0, 108, 0.45);
     border-radius: 10px;
     box-shadow:
-        inset 0 1.5px 1px rgba(255, 255, 255, 0.38),
-        inset 0 -1px 2px rgba(255, 0, 108, 0.18),
-        0 0 20px rgba(255, 0, 108, 0.18),
-        0 8px 20px rgba(14, 3, 8, 0.32);
-    color: #ffffff;
-    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.5),
+        0 0 18px rgba(255, 0, 108, 0.18),
+        0 8px 20px rgba(255, 0, 108, 0.16);
+    color: #000000;
     text-decoration: none;
     cursor: pointer;
     transition: background 0.2s ease, background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
@@ -93,20 +88,20 @@ body.site-body .site-main a.hero-cta:hover,
 body.site-body .hero-cta:hover,
 body.site-body .gallery-filter-btn:hover,
 body.site-body .gallery-filter-btn.is-active {
-    background: linear-gradient(
-        145deg,
-        rgba(255, 255, 255, 0.92),
-        rgba(255, 220, 236, 0.84)
-    );
-    color: #ff006c;
-    text-shadow: none;
-    border-color: rgba(255, 255, 255, 0.95);
+    background: #ff006c;
+    color: #ffffff;
+    border-color: #ff006c;
     box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.75),
-        0 0 24px rgba(255, 0, 108, 0.32),
-        0 8px 22px rgba(255, 0, 108, 0.24);
+        0 0 22px rgba(255, 0, 108, 0.28),
+        0 8px 22px rgba(255, 0, 108, 0.22);
     text-decoration: none;
     transform: translateY(-2px);
+}
+
+body.site-body .site-nav a:hover .fa,
+body.site-body .site-nav a[aria-current="page"] .fa,
+body.site-body .hero-cta:hover .fa {
+    color: #ffffff !important;
 }
 
 .site-main {
@@ -131,35 +126,35 @@ body.site-body .gallery-filter-btn.is-active {
     background:
         radial-gradient(
             circle at var(--frost-x) var(--frost-y),
-            rgba(255, 165, 205, 0.28),
-            rgba(255, 0, 108, 0.16) 58%,
-            rgba(255, 255, 255, 0.08) 100%
+            rgba(255, 165, 205, 0.24),
+            rgba(255, 0, 108, 0.08) 58%,
+            rgba(255, 255, 255, 0.72) 100%
         );
     backdrop-filter: blur(18px) saturate(165%);
     -webkit-backdrop-filter: blur(18px) saturate(165%);
-    border: 1.5px solid rgba(255, 140, 190, 0.34);
+    border: 1.5px solid rgba(255, 0, 108, 0.25);
     border-bottom: none;
     border-radius: 14px;
     box-shadow:
-        inset 0 1px 1px rgba(255, 255, 255, 0.22),
-        0 0 28px rgba(255, 0, 108, 0.20),
-        0 12px 32px rgba(255, 0, 108, 0.26);
-    color: #ffffff;
+        inset 0 1px 1px rgba(255, 255, 255, 0.6),
+        0 0 24px rgba(255, 0, 108, 0.12),
+        0 12px 32px rgba(255, 0, 108, 0.14);
+    color: #000000;
     overflow: hidden;
 }
 
 .hero-banner h2 {
     margin-top: 0;
-    color: #ffffff;
+    color: #000000;
 }
 
 .site-main a:not(.hero-cta) {
-    color: #ff85b8;
+    color: #ff006c;
     text-decoration: none;
 }
 
 .site-main a:not(.hero-cta):hover {
-    color: #ffffff;
+    color: #000000;
     text-decoration: underline;
 }
 
@@ -227,7 +222,7 @@ button:focus-visible {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     flex: 0 0 auto;
-    background-color: #1d0a13;
+    background-color: #ffffff;
 }
 
 .gallery-card > .w3-container {
@@ -236,20 +231,20 @@ button:focus-visible {
     flex-direction: column;
     justify-content: flex-start;
     padding: 16px 22px 24px;
-    background: linear-gradient(180deg, rgba(255, 0, 108, 0.14), rgba(255, 130, 185, 0.18));
+    background: linear-gradient(180deg, rgba(255, 0, 108, 0.08), rgba(255, 130, 185, 0.14));
 }
 
 .gallery-card h3,
 .resume-panel h2,
 .focus-band h3 {
-    color: #ffffff;
+    color: #000000;
     letter-spacing: 0.4px;
     margin-top: 4px;
     font-size: 1.5rem;
 }
 
 .gallery-card p {
-    color: #ffe8f2;
+    color: #000000;
     font-size: 1.05rem;
 }
 
@@ -264,7 +259,7 @@ button:focus-visible {
 }
 
 .accent-text {
-    color: #ff85b8;
+    color: #ff006c;
 }
 
 .accent-tag {
@@ -274,11 +269,11 @@ button:focus-visible {
 
 .divider-line {
     border: 0;
-    border-top: 1px solid rgba(255, 140, 190, 0.28);
+    border-top: 1px solid rgba(255, 0, 108, 0.24);
 }
 
 .site-footer {
-    color: rgba(255, 255, 255, 0.8);
+    color: #000000;
 }
 
 #inline-lightbox {
@@ -286,7 +281,7 @@ button:focus-visible {
     position: fixed;
     inset: 0;
     z-index: 999;
-    background: rgba(18, 5, 11, 0.82);
+    background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     align-items: center;
@@ -305,8 +300,9 @@ button:focus-visible {
     overflow: auto;
     padding: 20px;
     border-radius: 14px;
-    background: rgba(38, 11, 24, 0.92);
-    border: 1.5px solid rgba(255, 140, 190, 0.4);
+    background: #ffffff;
+    border: 1.5px solid rgba(255, 0, 108, 0.35);
+    color: #000000;
 }
 
 #inline-lightbox-img {
