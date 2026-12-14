@@ -1,5 +1,5 @@
 (function () {
-    const glassPanels = document.querySelectorAll(".gallery-card, .hero-banner, .resume-panel, .contact-wrap, .lightbox-dialog");
+    const glassPanels = document.querySelectorAll(".gallery-card, .hero-banner, .resume-panel, .contact-wrap, .focus-band, .lightbox-dialog");
     if (glassPanels.length) {
         glassPanels.forEach(function (panel) {
             panel.classList.add("frosted-glass");
