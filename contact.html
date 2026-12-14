@@ -1,24 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Christian Vazquez | Graphic Design Portfolio</title>
+    <title>Contact | Christian Vazquez</title>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/my-styles.css?v=14">
     <style>
-        .contact-confirmation-box {
-            display: none;
-            margin-top: 14px;
-            padding: 12px 16px;
-            border-radius: 8px;
-            border: 1.5px solid #ff006c;
-            background-color: rgba(255, 255, 255, 0.92);
+        .contact-wrap {
+            max-width: 680px;
+            margin: 36px auto 56px;
+            padding: 32px;
+        }
+        .contact-wrap h2 {
+            margin-top: 0;
+            margin-bottom: 6px;
+            font-size: 2rem;
+        }
+        .contact-sub {
+            margin-top: 0;
+            margin-bottom: 24px;
+            font-size: 1rem;
+            font-weight: normal;
+            color: #3a3237;
+        }
+        .contact-field {
+            margin-bottom: 18px;
+        }
+        .contact-field label {
+            display: block;
+            width: 100%;
+            margin-bottom: 7px;
+            font-size: 0.95rem;
             color: #141113;
         }
-        .contact-confirmation-box.is-visible {
+        .contact-input,
+        .contact-textarea {
             display: block;
+            width: 100%;
+            padding: 12px 14px;
+            font-size: 1rem;
+            font-weight: normal;
+            line-height: 1.4;
+            color: #141113;
+            background-color: #ffffff;
+            border: 1.5px solid #ff006c;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+        .contact-textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 22px;
+        }
+        .contact-actions .hero-cta {
+            margin-top: 0;
+            font-size: 0.95rem;
+            padding: 10px 18px;
+        }
+        .contact-confirm {
+            display: none;
+            margin-top: 22px;
+            padding: 16px 18px;
+            border-radius: 8px;
+            border: 1.5px solid #ff006c;
+            background-color: rgba(255, 0, 108, 0.07);
+            font-size: 0.95rem;
+            font-weight: normal;
+        }
+        .contact-confirm.is-visible {
+            display: block;
+        }
+        .contact-confirm p {
+            margin: 0 0 8px 0;
+        }
+        .contact-confirm p:last-child {
+            margin-bottom: 0;
         }
     </style>
 </head>
@@ -38,7 +101,7 @@
     <main class="w3-content site-main">
         <section class="w3-card gallery-card contact-wrap">
             <h2>Contact</h2>
-            <p>Send a message to <strong>cdravenv@gmail.com</strong>.</p>
+            <p class="contact-sub">Send a message to <strong>cdravenv@gmail.com</strong>.</p>
 
             <form id="email-contact-form">
                 <div class="contact-field">
@@ -58,12 +121,12 @@
 
                 <div class="contact-field">
                     <label for="sender-message">Message</label>
-                    <textarea id="sender-message" name="message" rows="5" class="contact-textarea" required></textarea>
+                    <textarea id="sender-message" name="message" class="contact-textarea" required></textarea>
                 </div>
 
                 <div class="contact-actions">
-                    <button type="submit" id="send-email-btn" class="w3-button hero-cta">Send to cdravenv@gmail.com</button>
-                    <button type="button" id="copy-email-btn" class="w3-button hero-cta">Copy cdravenv@gmail.com</button>
+                    <button type="submit" id="send-email-btn" class="hero-cta">Send to cdravenv@gmail.com</button>
+                    <button type="button" id="copy-email-btn" class="hero-cta">Copy cdravenv@gmail.com</button>
                 </div>
             </form>
 
