@@ -25,12 +25,12 @@ body.site-body {
     position: relative;
     z-index: 300;
     overflow: visible !important;
-    background: rgba(255, 0, 108, 0.72);
+    background: rgba(255, 0, 108, 0.84);
     backdrop-filter: blur(20px) saturate(165%);
     -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: 1px solid rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
-    box-shadow: 0 10px 28px rgba(255, 0, 108, 0.35);
+    box-shadow: 0 10px 28px rgba(255, 0, 108, 0.36);
     padding: 24px 32px;
 }
 
@@ -83,12 +83,12 @@ body.site-body {
     min-width: 190px;
     padding: 8px;
     border-radius: 12px;
-    background: rgba(255, 0, 108, 0.82);
+    background: rgba(255, 0, 108, 0.90);
     backdrop-filter: blur(24px) saturate(170%);
     -webkit-backdrop-filter: blur(24px) saturate(170%);
-    border: 1.5px solid rgba(255, 255, 255, 0.5);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
     border-bottom: none;
-    box-shadow: 0 14px 30px rgba(255, 0, 108, 0.35);
+    box-shadow: 0 14px 30px rgba(255, 0, 108, 0.38);
     flex-direction: column;
     gap: 6px;
     z-index: 9999;
@@ -116,7 +116,7 @@ body.site-body {
     background: #ff006c !important;
     backdrop-filter: blur(20px) saturate(165%);
     -webkit-backdrop-filter: blur(20px) saturate(165%);
-    border: 1.5px solid rgba(255, 255, 255, 0.45);
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
     border-radius: 10px;
     box-shadow:
@@ -186,6 +186,17 @@ body.site-body {
     margin-top: 8px;
 }
 
+#selected-work {
+    margin-top: 20px;
+    border-radius: 12px;
+    background: rgba(255, 0, 108, 0.84);
+    backdrop-filter: blur(20px) saturate(165%);
+    -webkit-backdrop-filter: blur(20px) saturate(165%);
+    border: 1.5px solid rgba(255, 255, 255, 0.55);
+    border-bottom: none;
+    box-shadow: 0 12px 30px rgba(255, 0, 108, 0.34);
+}
+
 .hero-banner,
 .gallery-card,
 .resume-panel,
@@ -199,9 +210,9 @@ body.site-body {
     background:
         radial-gradient(
             circle at var(--frost-x) var(--frost-y),
-            rgba(255, 120, 175, 0.88),
-            rgba(255, 0, 108, 0.72) 52%,
-            rgba(255, 0, 108, 0.62) 100%
+            rgba(255, 130, 182, 0.92),
+            rgba(255, 0, 108, 0.82) 52%,
+            rgba(255, 0, 108, 0.74) 100%
         ) !important;
     backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
     -webkit-backdrop-filter: blur(var(--frost-blur)) saturate(165%) contrast(105%);
@@ -210,7 +221,7 @@ body.site-body {
     border-radius: 12px;
     box-shadow:
         inset 0 1px 2px rgba(255, 255, 255, 0.65),
-        0 14px 34px rgba(255, 0, 108, 0.34);
+        0 14px 34px rgba(255, 0, 108, 0.36);
     color: #ffffff;
     overflow: hidden;
     transition: backdrop-filter 0.25s ease, -webkit-backdrop-filter 0.25s ease;
@@ -248,12 +259,12 @@ button:focus-visible {
     margin-top: 10px;
     padding: 10px 14px;
     border-radius: 12px;
-    background: rgba(255, 0, 108, 0.74);
+    background: rgba(255, 0, 108, 0.80);
     backdrop-filter: blur(20px) saturate(160%);
     -webkit-backdrop-filter: blur(20px) saturate(160%);
     border: 1.5px solid rgba(255, 255, 255, 0.5);
     border-bottom: none;
-    box-shadow: 0 10px 24px rgba(255, 0, 108, 0.30);
+    box-shadow: 0 10px 24px rgba(255, 0, 108, 0.32);
 }
 
 .focus-band .w3-row-padding {
@@ -335,7 +346,7 @@ button:focus-visible {
     aspect-ratio: 1 / 1;
     overflow: hidden;
     flex: 0 0 auto;
-    background-color: rgba(255, 0, 108, 0.25);
+    background-color: rgba(255, 0, 108, 0.22);
 }
 
 .gallery-card > .w3-container {
@@ -371,16 +382,16 @@ button:focus-visible {
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
     display: block;
-    filter: blur(12px);
-    transform: scale(1.08);
-    transition: filter 0.25s ease, transform 0.25s ease;
+    filter: none;
+    transform: scale(1);
+    transition: transform 0.25s ease;
 }
 
 .gallery-card:hover .gallery-img,
 .gallery-card a:focus-visible .gallery-img,
 .gallery-card .gallery-trigger:focus-visible .gallery-img {
-    filter: blur(0);
-    transform: scale(1.04);
+    filter: none;
+    transform: scale(1.03);
 }
 
 .lightbox-modal,
@@ -392,7 +403,7 @@ button:focus-visible {
     align-items: center;
     justify-content: center;
     padding: 20px;
-    background: rgba(255, 0, 108, 0.22);
+    background: rgba(255, 0, 108, 0.24);
     backdrop-filter: blur(22px) saturate(165%) brightness(1.05);
     -webkit-backdrop-filter: blur(22px) saturate(165%) brightness(1.05);
 }
@@ -411,12 +422,12 @@ button:focus-visible {
     overflow-y: auto;
     padding: 22px 28px 28px;
     border-radius: 18px;
-    background: rgba(255, 0, 108, 0.85);
+    background: rgba(255, 0, 108, 0.88);
     backdrop-filter: blur(26px) saturate(170%);
     -webkit-backdrop-filter: blur(26px) saturate(170%);
     border: 1.5px solid rgba(255, 255, 255, 0.55);
     border-bottom: none;
-    box-shadow: 0 20px 55px rgba(255, 0, 108, 0.36);
+    box-shadow: 0 20px 55px rgba(255, 0, 108, 0.38);
     box-sizing: border-box;
     text-align: center;
 }
@@ -433,7 +444,7 @@ button:focus-visible {
     background: #ff006c;
     backdrop-filter: blur(18px) saturate(160%);
     -webkit-backdrop-filter: blur(18px) saturate(160%);
-    box-shadow: 0 8px 20px rgba(255, 0, 108, 0.32);
+    box-shadow: 0 8px 20px rgba(255, 0, 108, 0.34);
     color: #ffffff;
     font-weight: bold;
     font-size: 1rem;
@@ -457,7 +468,7 @@ button:focus-visible {
     margin: 12px auto 18px;
     border-radius: 12px;
     object-fit: contain;
-    box-shadow: 0 14px 36px rgba(255, 0, 108, 0.28);
+    box-shadow: 0 14px 36px rgba(255, 0, 108, 0.30);
 }
 
 .lightbox-caption,
@@ -494,22 +505,18 @@ button:focus-visible {
 }
 
 .divider-line {
-    border-color: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.4);
 }
 
 .site-footer {
-    background-color: #ffffff;
+    background-color: rgba(255, 0, 108, 0.84);
     border: none;
     border-top: none;
+    box-shadow: 0 -8px 24px rgba(255, 0, 108, 0.28);
     color: #ffffff;
     font-size: 0.95rem;
 }
 
-#selected-work h2,
-#selected-work p {
-    color: #ff006c;
-}
-
 .site-footer p {
-    color: #ff006c;
+    color: #ffffff;
 }
