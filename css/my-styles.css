@@ -93,8 +93,8 @@ body.site-body .hero-cta:hover,
 body.site-body .gallery-filter-btn:hover,
 body.site-body .gallery-filter-btn.is-active {
     background: #ff006c;
-    color: #ffffff;
-    text-shadow: 0 1px 8px rgba(255, 255, 255, 0.28);
+    color: #000000;
+    text-shadow: 0 1px 8px rgba(255, 255, 255, 0.35);
     border-color: #ff006c;
     box-shadow:
         0 0 22px rgba(255, 0, 108, 0.28),
@@ -106,7 +106,7 @@ body.site-body .gallery-filter-btn.is-active {
 body.site-body .site-nav a:hover .fa,
 body.site-body .site-nav a[aria-current="page"] .fa,
 body.site-body .hero-cta:hover .fa {
-    color: #ffffff !important;
+    color: #000000 !important;
 }
 
 .site-main {
@@ -283,7 +283,7 @@ button:focus-visible {
 
 .accent-tag {
     background-color: #ff006c;
-    color: #ffffff;
+    color: #000000;
     text-shadow: none;
 }
 
